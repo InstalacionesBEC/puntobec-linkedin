@@ -88,3 +88,14 @@
 - Publicación 28/11 (rutina de publicación): INCIDENCIA. Zapier devolvió "Could not find entity" y el GET de comprobación "No virtual resource found". No se sabe si se publicó; revisar a mano. Sin reintento.
 - Tareas de Zapier usadas hoy: desconocido (1 escritura con error, 1 lectura con error).
 - Intervención manual necesaria: sí (comprobar la página PuntoBEC).
+
+## 2026-11-29 (domingo) · inicio 16:16 → publicación 19:00 (Madrid) · NUBE
+- Fuentes consultadas: 17 consultas WebSearch; LSE y Protiviti (nota de prensa original, 17/11), Hubstaff State of the Workweek (original, encuesta de octubre), Zoom al Trabajo Chile (Cooperativa, 27/11), Factor Wellbeing IPBI (NotiMx, 25/11, verificado en un solo medio). Conversación: Hacker News Working with AI, 91 puntos y 79 comentarios, 24/11, captura 29/11 ~15:20 UTC. Reddit no accesible. Sin análisis de publicaciones de LinkedIn de terceros (modo gratuito).
+- Ventana: ampliada a 7 días (pocos estudios nuevos de 24–48 h).
+- Tema seleccionado: IA ahorra tiempo pero se reinvierte en más trabajo; puntuación 20/25 (detalle en datos/investigacion/2026-11-29.md).
+- Enfoque original de PuntoBEC: pauta para autónomos, decidir de antemano qué hacer con el tiempo ahorrado.
+- Conversación que se busca provocar: qué hace cada autónomo con una hora ahorrada.
+- Imagen: estilo dato, tema claro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-11-29.png
+- Publicación: pendiente de la rutina de publicación.
+- Tareas de Zapier usadas hoy: 0 (investigación)
+- Intervención manual necesaria: no. Aviso: la publicación del 28/11 quedó como INCIDENCIA (no se sabe si salió); revisar a mano.
