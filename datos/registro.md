@@ -96,6 +96,6 @@
 - Enfoque original de PuntoBEC: pauta para autónomos, decidir de antemano qué hacer con el tiempo ahorrado.
 - Conversación que se busca provocar: qué hace cada autónomo con una hora ahorrada.
 - Imagen: estilo dato, tema claro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-11-29.png
-- Publicación: pendiente de la rutina de publicación.
-- Tareas de Zapier usadas hoy: 0 (investigación)
+- Publicación: VERIFICADA por la respuesta de Zapier (urn:li:share:7532868375107133440, lifecycleState PUBLISHED, 19:09 Madrid, imagen sí, autor PuntoBEC).
+- Tareas de Zapier usadas hoy: 2 (1 escritura)
 - Intervención manual necesaria: no. Aviso: la publicación del 28/11 quedó como INCIDENCIA (no se sabe si salió); revisar a mano.
