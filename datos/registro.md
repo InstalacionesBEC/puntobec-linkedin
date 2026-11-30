@@ -82,7 +82,7 @@
 - Enfoque original de PuntoBEC: regla de espera de 24 h y una línea escrita (problema, ahorro, alternativa) antes de comprar para el negocio; sin experiencias inventadas.
 - Conversación que se busca provocar: qué regla usa el autónomo para decidir compras del negocio sin que la oferta decida.
 - Imagen: estilo comparacion, tema oscuro, https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-11-28.png (URL comprobada, 200).
-- Publicación: pendiente de la rutina de publicación.
+- Publicación: VERIFICADA por la respuesta de Zapier (lifecycleState PUBLISHED, autor organización 145510157, imagen sí, texto íntegro), id urn:li:share:7533081299964620801, hora real 09:16 Madrid (activación en el límite de los 15 min; sin reintentos).
 - Tareas de Zapier usadas hoy: 0.
 - Intervención manual necesaria: no. Desviación: el reloj registró menos de 30 min de investigación (se cumplieron consultas y fuentes mínimas).
 - Publicación 28/11 (rutina de publicación): INCIDENCIA. Zapier devolvió "Could not find entity" y el GET de comprobación "No virtual resource found". No se sabe si se publicó; revisar a mano. Sin reintento.
@@ -107,6 +107,6 @@
 - Enfoque original de PuntoBEC: pauta para autónomos, auditar una semana la fricción repetida antes de recortar horas.
 - Conversación que se busca provocar: qué fricción pesa más que las horas.
 - Imagen: estilo comparacion, tema oscuro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-11-30.png
-- Publicación: pendiente de la rutina de publicación.
-- Tareas de Zapier usadas hoy: 0 (investigación)
+- Publicación: VERIFICADA por la respuesta de Zapier (lifecycleState PUBLISHED, autor organización 145510157, imagen sí, texto íntegro), id urn:li:share:7533081299964620801, hora real 09:16 Madrid (activación en el límite de los 15 min; sin reintentos).
+- Tareas de Zapier usadas hoy: 2 (publicación)
 - Intervención manual necesaria: no. Desviación: el reloj registró unos minutos de investigación (se cumplieron consultas y aperturas mínimas); el mínimo de 3 fuentes en ventana se cumple de forma ajustada (ver investigación).
