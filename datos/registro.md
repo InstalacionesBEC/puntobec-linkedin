@@ -110,3 +110,9 @@
 - Publicación: VERIFICADA por la respuesta de Zapier (lifecycleState PUBLISHED, autor organización 145510157, imagen sí, texto íntegro), id urn:li:share:7533081299964620801, hora real 09:16 Madrid (activación en el límite de los 15 min; sin reintentos).
 - Tareas de Zapier usadas hoy: 2 (publicación)
 - Intervención manual necesaria: no. Desviación: el reloj registró unos minutos de investigación (se cumplieron consultas y aperturas mínimas); el mínimo de 3 fuentes en ventana se cumple de forma ajustada (ver investigación).
+
+## 2026-11-30 · revisión semanal de métricas (lunes ~10:10 Madrid, rutina de la nube)
+- Lectura de rest/posts OK: 6 publicaciones en la página; la del 28/11 SÍ salió (11:05) y el duplicado del 26/11 ya no existe. Estadísticas (3 intentos) y comentarios: n/d ("No virtual resource found"; linkedin.com 403).
+- Salidas: datos/metricas/2026-11-30.md, datos/aprendizajes.md (nuevo, 6 criterios sin datos de rendimiento), datos/respuestas-propuestas/2026-11-30.md (plantillas; no hay comentarios legibles).
+- Tareas de Zapier usadas hoy: 2 seguras (1 lectura OK) + 3 lecturas fallidas (consumo incierto, máx. 8 en total). No se ha publicado nada.
+- Intervención manual necesaria: sí. Copiar a mano impresiones/reacciones/comentarios/seguidores desde el administrador de la página y revisar permisos de estadísticas del conector Zapier (LinkedIn).
