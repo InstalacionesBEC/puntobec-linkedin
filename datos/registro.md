@@ -99,3 +99,14 @@
 - Publicación: VERIFICADA por la respuesta de Zapier (urn:li:share:7532868375107133440, lifecycleState PUBLISHED, 19:09 Madrid, imagen sí, autor PuntoBEC).
 - Tareas de Zapier usadas hoy: 2 (1 escritura)
 - Intervención manual necesaria: no. Aviso: la publicación del 28/11 quedó como INCIDENCIA (no se sabe si salió); revisar a mano.
+
+## 2026-11-30 (lunes) · inicio 06:16 → publicación 09:00 (Madrid) · NUBE
+- Fuentes consultadas: unas 33 consultas WebSearch; Stanford Medicine en Mayo Clinic Proceedings (nota EurekAlert 24/11, fuente primaria), Anthropic Working with AI (23/11, primaria), Texas A&M sit-stand (nota 11/11, cobertura 23/11 solo en listado). Conversación: Hacker News "Why aren't we working 2-days a week?", 69 puntos y 96 comentarios, 25/11, captura 30/11 ~05:20 UTC. Reddit bloqueado. Sin análisis de publicaciones de LinkedIn de terceros (modo gratuito).
+- Ventana: ampliada a 7 días (casi no hay estudios de 24–48 h).
+- Tema seleccionado: horas frente a eficiencia percibida en el burnout (Stanford) con debate HN sobre jornada; puntuación 23/25 (detalle en datos/investigacion/2026-11-30.md).
+- Enfoque original de PuntoBEC: pauta para autónomos, auditar una semana la fricción repetida antes de recortar horas.
+- Conversación que se busca provocar: qué fricción pesa más que las horas.
+- Imagen: estilo comparacion, tema oscuro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-11-30.png
+- Publicación: pendiente de la rutina de publicación.
+- Tareas de Zapier usadas hoy: 0 (investigación)
+- Intervención manual necesaria: no. Desviación: el reloj registró unos minutos de investigación (se cumplieron consultas y aperturas mínimas); el mínimo de 3 fuentes en ventana se cumple de forma ajustada (ver investigación).
