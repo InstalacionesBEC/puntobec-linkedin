@@ -133,11 +133,26 @@ Antes de elegir, lee `datos/aprendizajes.md` y las 3 últimas publicaciones de `
 
 ## PASO 3 · Imagen (obligatoria)
 1. Escribe `datos/graficos/AAAA-MM-DD.json` para `scripts/tarjeta.py`, adaptado a ESTA publicación.
-   - Estilos disponibles: "titular", "lista", "comparacion" (bloques "Título|texto") y "dato" (cifra verificable con fuente en `dato_texto`).
-   - Campos: etiqueta, titular (resume el aprendizaje en 4–14 palabras, no la primera frase), pregunta y tema "claro" u "oscuro".
-   - Alterna estilo y tema respecto al día anterior.
+   **Regla de oro (petición del usuario, 30/11/2026):** la imagen debe ser GRÁFICA. Con un vistazo de 2 segundos, sin leer el post, se tiene que entender de qué va: el dato, la comparación, los pasos o la idea. Nada de imágenes que sean solo texto.
+   - Lee la cabecera de `scripts/tarjeta.py` (campos de cada estilo) y mira los ejemplos de `scripts/ejemplos/` (JSON + PNG).
+   - Elige el estilo según la ESTRUCTURA del post:
+
+     | Si el post trata de… | Estilo |
+     |---|---|
+     | una cifra en % o "X de cada 10" | `personas` (pictograma) o `dato` con `porcentaje` (anillo) |
+     | dos o más cifras que se comparan | `barras` |
+     | antes/después, mito/realidad, opción A/B | `comparacion` (2 bloques con icono) |
+     | un método o pasos en orden | `pasos` (3-4, con icono) |
+     | 2-4 ideas, preguntas o señales | `lista` (con icono) |
+     | una sola idea fuerte sin cifras | `icono` (icono grande) |
+
+   - **Iconos obligatorios** en todos los bloques y elegidos para que representen literalmente la idea (reloj = tiempo, batería baja = agotamiento, diana = foco, moneda = dinero, balanza = decisión…). Busca nombres con `python3.13 scripts/tarjeta.py --buscar <palabra en inglés>` (p. ej. `--buscar money`, `--buscar battery`). Si pones un nombre que no existe, el script falla y sugiere parecidos: corrige y repite.
+   - Iconos útiles: clock, hourglass, calendar, brain, bulb, target, focus-2, eye, coin, coins, cash, currency-euro, pig-money, wallet, chart-line, trending-up, trending-down, briefcase, rocket, heart, mood-smile, mood-sad, battery-1, battery-4, flame, zzz, moon, sun, coffee, device-mobile, bell-off, mail, messages, list-check, check, x, arrows-split, route, directions, scale, hand-stop, ban, alert-triangle, puzzle, stairs-up, trophy, tool, adjustments, inbox, refresh, repeat, player-pause, power, wifi-off, device-laptop, gauge, plant-2, seedling, mountain, run, walk, yoga, lock, key, shield-check, robot, sparkles, books, notebook, home, beach, umbrella, door-exit, compass, flag, users, user-filled, user-check, building, bed.
+   - **Poco texto:** titular de 3-9 palabras; títulos de bloque de 2-6 palabras; textos de apoyo de 10 palabras como máximo. Los detalles van en el post, no en la imagen.
+   - **Cifras:** solo cifras verificadas del post; si hay cifras, pon siempre `fuente`.
+   - Alterna estilo y tema ("claro"/"oscuro") respecto al día anterior.
 2. Genera la imagen: `python3.13 scripts/tarjeta.py datos/graficos/AAAA-MM-DD.json datos/graficos/AAAA-MM-DD.png`. Usa `python3.13`, porque con `python3` Pillow falla.
-3. Ábrela con Read y revísala: texto cortado, solapes, erratas y legibilidad. Si algo falla, corrígelo y vuelve a generarla.
+3. Ábrela con Read y revísala: texto cortado, solapes, erratas y legibilidad. Pregúntate además: "si solo veo la imagen 2 segundos, ¿sé de qué va el post?". Si no, cambia el estilo o los iconos y vuelve a generarla.
 4. Haz commit y push de la imagen.
 5. Comprueba con WebFetch que la URL pública responde: `https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/<rama>/datos/graficos/AAAA-MM-DD.png`.
 6. Guarda en `datos/publicaciones/AAAA-MM-DD.md`, con `estado: LISTA`:

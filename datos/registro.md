@@ -116,3 +116,7 @@
 - Salidas: datos/metricas/2026-11-30.md, datos/aprendizajes.md (nuevo, 6 criterios sin datos de rendimiento), datos/respuestas-propuestas/2026-11-30.md (plantillas; no hay comentarios legibles).
 - Tareas de Zapier usadas hoy: 2 seguras (1 lectura OK) + 3 lecturas fallidas (consumo incierto, máx. 8 en total). No se ha publicado nada.
 - Intervención manual necesaria: sí. Copiar a mano impresiones/reacciones/comentarios/seguidores desde el administrador de la página y revisar permisos de estadísticas del conector Zapier (LinkedIn).
+
+## 2026-11-30 · imágenes más gráficas (sesión interactiva)
+- Petición del usuario: que la imagen explique el post de un vistazo (iconos, gráficos), para las publicaciones FUTURAS.
+- scripts/tarjeta.py rehecho: estilos icono, comparacion, barras, personas (pictograma), pasos, lista y dato (anillo), todos con iconos Tabler (MIT, en scripts/iconos/). Ejemplos en scripts/ejemplos/. INSTRUCCIONES.md PASO 3 actualizado con la tabla de elección de estilo.
