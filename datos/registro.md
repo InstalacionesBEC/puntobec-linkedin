@@ -128,6 +128,6 @@
 - Enfoque original de PuntoBEC: pauta para autónomos, probar dos semanas un hábito de calma con una señal observable.
 - Conversación que se busca provocar: qué hábito de bienestar no funcionó y cómo se dieron cuenta.
 - Imagen: estilo pasos, tema claro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-01.png
-- Publicación: pendiente de la rutina de publicación (22:31).
-- Tareas de Zapier usadas hoy: 0 (investigación)
+- Publicación: VERIFICADA (urn:li:share:7533644064093720578, 22:31 Madrid, imagen sí; respuesta de Zapier PUBLISHED, PUBLIC).
+- Tareas de Zapier usadas hoy: 2 (publicación)
 - Intervención manual necesaria: no. Desviación: el reloj del entorno registró ~10 min de investigación (mínimos de consultas y aperturas cumplidos); la interacción observable viene de un hilo de HN cercano, no del estudio (ver limitaciones).
