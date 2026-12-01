@@ -120,3 +120,14 @@
 ## 2026-11-30 · imágenes más gráficas (sesión interactiva)
 - Petición del usuario: que la imagen explique el post de un vistazo (iconos, gráficos), para las publicaciones FUTURAS.
 - scripts/tarjeta.py rehecho: estilos icono, comparacion, barras, personas (pictograma), pasos, lista y dato (anillo), todos con iconos Tabler (MIT, en scripts/iconos/). Ejemplos en scripts/ejemplos/. INSTRUCCIONES.md PASO 3 actualizado con la tabla de elección de estilo.
+
+## 2026-12-01 (martes) · inicio 19:32 → publicación 22:31 (Madrid) · NUBE
+- Fuentes consultadas: 21 consultas WebSearch; USF/Journal of Business Ethics (nota original 16/11; cobertura Phys.org 24/11 y Nautilus 30/11, abiertas), Berkeley Possibility Lab EMS (30/11, primaria), Stanford (24/11, ya usada). Conversación: Hacker News "Goals don't work. Rely on your values" 281 puntos y 105 comentarios (captura 1/12 ~18:40 UTC); hilo de mindfulness 1 punto, 0 comentarios. Sin análisis de publicaciones de LinkedIn de terceros (modo gratuito).
+- Ventana: ampliada a 7 días (pocos estudios de 24–48 h).
+- Tema seleccionado: mindfulness que empeora el trato en un subgrupo + pauta de probar hábitos con señal observable; puntuación 20/25 (detalle en datos/investigacion/2026-12-01.md).
+- Enfoque original de PuntoBEC: pauta para autónomos, probar dos semanas un hábito de calma con una señal observable.
+- Conversación que se busca provocar: qué hábito de bienestar no funcionó y cómo se dieron cuenta.
+- Imagen: estilo pasos, tema claro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-01.png
+- Publicación: pendiente de la rutina de publicación (22:31).
+- Tareas de Zapier usadas hoy: 0 (investigación)
+- Intervención manual necesaria: no. Desviación: el reloj del entorno registró ~10 min de investigación (mínimos de consultas y aperturas cumplidos); la interacción observable viene de un hilo de HN cercano, no del estudio (ver limitaciones).
