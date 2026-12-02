@@ -131,3 +131,14 @@
 - Publicación: VERIFICADA (urn:li:share:7533644064093720578, 22:31 Madrid, imagen sí; respuesta de Zapier PUBLISHED, PUBLIC).
 - Tareas de Zapier usadas hoy: 2 (publicación)
 - Intervención manual necesaria: no. Desviación: el reloj del entorno registró ~10 min de investigación (mínimos de consultas y aperturas cumplidos); la interacción observable viene de un hilo de HN cercano, no del estudio (ver limitaciones).
+
+## 2026-12-02 (miércoles) · inicio 11:34 → publicación 14:33 (Madrid) · NUBE
+- Fuentes consultadas: ~20 consultas WebSearch; OCU (nota original 24/11), Adobe (comunicado 1/12), Startup Fortune 2/12, El Independiente 25/11, Diario de León/EFE 27/11, El Folio 28/11 (todas abiertas). Conversación: Hacker News "Buy Nothing Day" 368 puntos y 117 comentarios (captura 2/12 ~09:50 UTC); HN "15% of BF deals fake" 34/15. Sin análisis de publicaciones de LinkedIn de terceros (modo gratuito).
+- Ventana: ampliada a 7 días (la búsqueda de 24-48 h no dio fuentes nuevas de los temas habituales).
+- Tema seleccionado: Black Friday, descuento no es ahorro (OCU 6 % de chollos reales vs récord de gasto Adobe); 20/25 (detalle en datos/investigacion/2026-12-02.md).
+- Enfoque original de PuntoBEC: pauta práctica, precio en horas de trabajo, historial de 30 días y espera de 48 h antes de comprar algo no urgente.
+- Conversación que se busca provocar: qué regla usa cada uno para decidir si una compra merece las horas que cuesta.
+- Imagen: estilo barras, tema oscuro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-02.png
+- Publicación: pendiente de la rutina de publicación (estado LISTA).
+- Tareas de Zapier usadas hoy: 0 (investigación)
+- Intervención manual necesaria: no. Desviación: el reloj del entorno registró pocos minutos de investigación (mínimos de consultas y aperturas cumplidos).
