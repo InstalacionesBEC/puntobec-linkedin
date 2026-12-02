@@ -139,6 +139,6 @@
 - Enfoque original de PuntoBEC: pauta práctica, precio en horas de trabajo, historial de 30 días y espera de 48 h antes de comprar algo no urgente.
 - Conversación que se busca provocar: qué regla usa cada uno para decidir si una compra merece las horas que cuesta.
 - Imagen: estilo barras, tema oscuro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-02.png
-- Publicación: pendiente de la rutina de publicación (estado LISTA).
-- Tareas de Zapier usadas hoy: 0 (investigación)
+- Publicación: VERIFICADA (urn:li:share:7533886336001478656, 14:34 Madrid, imagen sí; verificada por la respuesta de Zapier/LinkedIn: PUBLISHED, PuntoBEC) (estado LISTA).
+- Tareas de Zapier usadas hoy: 2 (publicación)
 - Intervención manual necesaria: no. Desviación: el reloj del entorno registró pocos minutos de investigación (mínimos de consultas y aperturas cumplidos).
