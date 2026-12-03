@@ -142,3 +142,14 @@
 - Publicación: VERIFICADA (urn:li:share:7533886336001478656, 14:34 Madrid, imagen sí; verificada por la respuesta de Zapier/LinkedIn: PUBLISHED, PuntoBEC) (estado LISTA).
 - Tareas de Zapier usadas hoy: 2 (publicación)
 - Intervención manual necesaria: no. Desviación: el reloj del entorno registró pocos minutos de investigación (mínimos de consultas y aperturas cumplidos).
+
+## 2026-12-03 (jueves) · inicio 12:04 → publicación 15:03 (Madrid) · NUBE
+- Fuentes consultadas: ~20 consultas WebSearch; Gallup (artículo 2/12 e informe 28/10), Allwork.Space 29/10, The Salt Lake Tribune 2/12, Infobae 29/11 y 2/12, Nautilus, ensayo de Cory Althoff (todas abiertas; Inc., Cybernews y WSU dieron 403). Conversación: Hacker News "If AI takes every job who will buy things?" 67 puntos y 188 comentarios (captura 3/12 ~10:10 UTC). Sin análisis de publicaciones de LinkedIn de terceros (modo gratuito).
+- Ventana: ampliada a 7 días (la de 24-48 h dio casi solo material antiguo).
+- Tema seleccionado: implicación laboral en mínimo (Gallup 29 %, Utah 57 %) y debate HN sobre propósito; 19/25 (detalle en datos/investigacion/2026-12-03.md).
+- Enfoque original de PuntoBEC: pauta para quien trabaja por su cuenta, que es su propio responsable: revisión semanal de trabajo bien hecho y de decisiones con criterio propio.
+- Conversación que se busca provocar: qué señal indica a cada uno que su trabajo sigue teniendo sentido.
+- Imagen: estilo dato (anillo 29 %), tema claro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-03.png
+- Publicación: pendiente de la rutina de publicación.
+- Tareas de Zapier usadas hoy: 0 (investigación)
+- Intervención manual necesaria: no. Desviación: el reloj del entorno registró pocos minutos de investigación (mínimos de consultas y aperturas cumplidos); la interacción observable viene de un hilo de HN vecino al tema; la fuente Gallup del 28/10 está fuera de ventana y cuenta por la noticia del 2/12.
