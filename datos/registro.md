@@ -150,6 +150,6 @@
 - Enfoque original de PuntoBEC: pauta para quien trabaja por su cuenta, que es su propio responsable: revisión semanal de trabajo bien hecho y de decisiones con criterio propio.
 - Conversación que se busca provocar: qué señal indica a cada uno que su trabajo sigue teniendo sentido.
 - Imagen: estilo dato (anillo 29 %), tema claro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-03.png
-- Publicación: pendiente de la rutina de publicación.
-- Tareas de Zapier usadas hoy: 0 (investigación)
+- Publicación: VERIFICADA (urn:li:share:7534256349581406208, 15:05 Madrid, lifecycleState PUBLISHED, imagen sí; verificada por la respuesta de Zapier).
+- Tareas de Zapier usadas hoy: 2 (publicación)
 - Intervención manual necesaria: no. Desviación: el reloj del entorno registró pocos minutos de investigación (mínimos de consultas y aperturas cumplidos); la interacción observable viene de un hilo de HN vecino al tema; la fuente Gallup del 28/10 está fuera de ventana y cuenta por la noticia del 2/12.
