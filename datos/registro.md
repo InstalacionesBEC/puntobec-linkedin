@@ -153,3 +153,14 @@
 - Publicación: VERIFICADA (urn:li:share:7534256349581406208, 15:05 Madrid, lifecycleState PUBLISHED, imagen sí; verificada por la respuesta de Zapier).
 - Tareas de Zapier usadas hoy: 2 (publicación)
 - Intervención manual necesaria: no. Desviación: el reloj del entorno registró pocos minutos de investigación (mínimos de consultas y aperturas cumplidos); la interacción observable viene de un hilo de HN vecino al tema; la fuente Gallup del 28/10 está fuera de ventana y cuenta por la noticia del 2/12.
+
+## 2026-12-04 (viernes) · inicio 12:38 → publicación 15:38 (Madrid) · NUBE
+- Fuentes consultadas: 14 consultas WebSearch; Gallup (30/11), Allwork.Space (1/12), blog DrawSolve (3/12), Gallup IA (16/11), NBER w36067, Addy Osmani (todas abiertas; Inc. 403, Reddit y WSJ no accesibles). Conversación: Hacker News "I quit big tech to build with AI" 625 puntos y 300 comentarios (captura 4/12 ~11:40 UTC). Sin análisis de publicaciones de LinkedIn de terceros (modo gratuito).
+- Ventana: ampliada a 7 días (la de 24-48 h dio casi solo material antiguo).
+- Tema seleccionado: burnout pesa más por la experiencia laboral que por las horas (Gallup) + decisiones difíciles en el trabajo con IA (HN); 21/25 (detalle en datos/investigacion/2026-12-04.md).
+- Enfoque original de PuntoBEC: pauta para quien trabaja por su cuenta: contar decisiones difíciles seguidas y fijar reglas para tareas rutinarias.
+- Conversación que se busca provocar: qué agota más a cada uno, las horas o el tipo de decisiones.
+- Imagen: estilo comparacion, tema oscuro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-04.png
+- Publicación: pendiente de la rutina de publicación.
+- Tareas de Zapier usadas hoy: 0 (investigación)
+- Intervención manual necesaria: no. Desviación: el reloj del entorno registró pocos minutos; la tercera fuente es un blog personal y la interacción viene de HN, no de los estudios.
