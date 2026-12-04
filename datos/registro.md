@@ -161,6 +161,6 @@
 - Enfoque original de PuntoBEC: pauta para quien trabaja por su cuenta: contar decisiones difíciles seguidas y fijar reglas para tareas rutinarias.
 - Conversación que se busca provocar: qué agota más a cada uno, las horas o el tipo de decisiones.
 - Imagen: estilo comparacion, tema oscuro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-04.png
-- Publicación: pendiente de la rutina de publicación.
-- Tareas de Zapier usadas hoy: 0 (investigación)
+- Publicación: VERIFICADA (urn:li:share:7534627253641715712, 15:38 Madrid, PUBLISHED, imagen sí; verificada por GET de la API). La primera llamada devolvió "Could not find entity" pero sí se publicó; no se reintentó.
+- Tareas de Zapier usadas hoy: 4 (publicación + comprobación GET)
 - Intervención manual necesaria: no. Desviación: el reloj del entorno registró pocos minutos; la tercera fuente es un blog personal y la interacción viene de HN, no de los estudios.
