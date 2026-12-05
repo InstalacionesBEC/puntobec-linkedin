@@ -164,3 +164,14 @@
 - Publicación: VERIFICADA (urn:li:share:7534627253641715712, 15:38 Madrid, PUBLISHED, imagen sí; verificada por GET de la API). La primera llamada devolvió "Could not find entity" pero sí se publicó; no se reintentó.
 - Tareas de Zapier usadas hoy: 4 (publicación + comprobación GET)
 - Intervención manual necesaria: no. Desviación: el reloj del entorno registró pocos minutos; la tercera fuente es un blog personal y la interacción viene de HN, no de los estudios.
+
+## 2026-12-05 (sábado) · inicio 08:10 → publicación 11:00 (Madrid) · NUBE
+- Fuentes consultadas: 14 consultas WebSearch y ~35 a HN; Digital Trends (4/12), Mapfre-Savia vía Periodista Digital y Beloud (4/12), Salt Lake Tribune (2/12), Gallup original (16/11), Allwork.Space, blog umr.io sobre Munger (28/11), biznews. Señal de conversación: Hacker News item 50694650, 134 puntos y 56 comentarios (captura 2026-12-05 07:11 UTC). Reuters y Fast Company no accesibles. Sin análisis de publicaciones de LinkedIn de terceros (modo gratuito).
+- Ventana: ampliada a 7 días (24-48 h dio material antiguo).
+- Tema seleccionado: decidir sin envidia ni presión por comparación (Munger + Gallup 33 %); 22/25 (detalle en datos/investigacion/2026-12-05.md).
+- Enfoque original de PuntoBEC: pauta para autónomos: escribir tres formas seguras de fracasar y preguntarse si decide por criterio o por miedo a quedarse atrás.
+- Conversación que se busca provocar: qué decisión de negocio tomada por comparación cambiarían hoy.
+- Imagen: estilo pasos, tema claro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-05.png
+- Publicación: pendiente de la rutina de publicación.
+- Tareas de Zapier usadas hoy: 0 (investigación)
+- Intervención manual necesaria: no. Desviación: el reloj del entorno marca pocos minutos de investigación (mínimos de consultas y aperturas cumplidos); el debate procede de HN, no del estudio.
