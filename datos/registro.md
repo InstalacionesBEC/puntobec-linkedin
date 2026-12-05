@@ -172,6 +172,6 @@
 - Enfoque original de PuntoBEC: pauta para autónomos: escribir tres formas seguras de fracasar y preguntarse si decide por criterio o por miedo a quedarse atrás.
 - Conversación que se busca provocar: qué decisión de negocio tomada por comparación cambiarían hoy.
 - Imagen: estilo pasos, tema claro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-05.png
-- Publicación: pendiente de la rutina de publicación.
-- Tareas de Zapier usadas hoy: 0 (investigación)
+- Publicación: VERIFICADA (urn:li:share:7534920847933952015, 11:05 Madrid, lifecycleState PUBLISHED, imagen sí; verificada con la respuesta de Zapier, sin GET adicional).
+- Tareas de Zapier usadas hoy: 2 (publicación)
 - Intervención manual necesaria: no. Desviación: el reloj del entorno marca pocos minutos de investigación (mínimos de consultas y aperturas cumplidos); el debate procede de HN, no del estudio.
