@@ -175,3 +175,14 @@
 - Publicación: VERIFICADA (urn:li:share:7534920847933952015, 11:05 Madrid, lifecycleState PUBLISHED, imagen sí; verificada con la respuesta de Zapier, sin GET adicional).
 - Tareas de Zapier usadas hoy: 2 (publicación)
 - Intervención manual necesaria: no. Desviación: el reloj del entorno marca pocos minutos de investigación (mínimos de consultas y aperturas cumplidos); el debate procede de HN, no del estudio.
+
+## 2026-12-06 (domingo) · inicio 16:16 → publicación 19:00 (Madrid) · NUBE
+- Fuentes consultadas: ~15 consultas WebSearch y ~14 a HN; blog tornikeo (5/12), doomers.ai, Glonce (6/12), TechBytes (derivado), Yahoo/Goldman (2/12), DrawSolve, Harvard GSE y KQED (fuera de ventana), otras 10 abiertas. Conversación: HN "Your Attention Costs $100k" 1194 puntos y 484 comentarios (captura 2026-12-06 15:17 UTC). Sin análisis de publicaciones de LinkedIn de terceros (modo gratuito).
+- Ventana: ampliada a 7 días (24-48 h dio material antiguo).
+- Tema seleccionado: visibilidad no es evidencia (lanzamientos pagados en X); 21/25 (detalle en datos/investigacion/2026-12-06.md).
+- Enfoque original de PuntoBEC: tres preguntas antes de adoptar algo viral y prueba pequeña y barata.
+- Conversación que se busca provocar: qué adoptaron por verlo en todas partes y qué les enseñó.
+- Imagen: estilo lista, tema oscuro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-06.png
+- Publicación: pendiente de la rutina de publicación.
+- Tareas de Zapier usadas hoy: 0
+- Intervención manual necesaria: no. Desviación: el reloj del entorno marca pocos minutos de investigación; la fuente principal es un blog con claims no confirmados por los implicados y el debate procede de HN; la tercera fuente (Glonce) es derivada.
