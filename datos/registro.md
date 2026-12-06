@@ -186,3 +186,8 @@
 - Publicación: pendiente de la rutina de publicación.
 - Tareas de Zapier usadas hoy: 0
 - Intervención manual necesaria: no. Desviación: el reloj del entorno marca pocos minutos de investigación; la fuente principal es un blog con claims no confirmados por los implicados y el debate procede de HN; la tercera fuente (Glonce) es derivada.
+
+### 2026-12-06 · Rutina de publicación (19:09 Madrid)
+- Publicación: INCIDENCIA. La publicación salió DUPLICADA. Ids: urn:li:share:7535405054514634752 (primera) y urn:li:share:7535405125780103168 (reintento), con imagen. Cada llamada de Zapier devolvió "Could not find entity", y el GET de comprobación intermedio aún no mostraba la primera (retraso de la API), por lo que se reintentó una vez según las reglas.
+- Tareas de Zapier usadas hoy: 2 escrituras (4 tareas) + 2 GET.
+- Intervención manual necesaria: sí. Borrar a mano una de las dos publicaciones en LinkedIn (la rutina no puede borrar).
