@@ -191,3 +191,14 @@
 - Publicación: INCIDENCIA. La publicación salió DUPLICADA. Ids: urn:li:share:7535405054514634752 (primera) y urn:li:share:7535405125780103168 (reintento), con imagen. Cada llamada de Zapier devolvió "Could not find entity", y el GET de comprobación intermedio aún no mostraba la primera (retraso de la API), por lo que se reintentó una vez según las reglas.
 - Tareas de Zapier usadas hoy: 2 escrituras (4 tareas) + 2 GET.
 - Intervención manual necesaria: sí. Borrar a mano una de las dos publicaciones en LinkedIn (la rutina no puede borrar).
+
+## 2026-12-07 (lunes) · inicio 06:15 → publicación 09:00 (Madrid) · NUBE
+- Fuentes consultadas: 12 consultas WebSearch y ~16 a HN; BLS (15/9, original), Fortune (31/10 y 4/9), Common Dreams/WSJ (3/12, WSJ no accesible), blog Dermendzhiev (4/12), Gallup (30/11), adam.ci, OWID. Conversación: HN "Why aren't we working less?" 366 puntos y 518 comentarios (captura 2026-12-07 05:16 UTC). Sin análisis de publicaciones de LinkedIn de terceros (modo gratuito).
+- Ventana: 7 días.
+- Tema seleccionado: horas, productividad y reparto de la ganancia; 23/25 (detalle en datos/investigacion/2026-12-07.md).
+- Enfoque original de PuntoBEC: la mejora de productividad no se reparte sola; reservar por escrito parte del tiempo ganado.
+- Conversación que se busca provocar: qué hacen con el tiempo ganado.
+- Imagen: estilo dato, tema claro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-07.png
+- Publicación: pendiente de la rutina de publicación.
+- Tareas de Zapier usadas hoy: 0
+- Intervención manual necesaria: no.
