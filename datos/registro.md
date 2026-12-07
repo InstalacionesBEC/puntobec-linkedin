@@ -213,3 +213,8 @@
 - Publicación: INCIDENCIA. Zapier devolvió "Could not find entity" en las 2 llamadas, pero ambas SÍ publicaron (con imagen, ~09:14-09:15 Madrid). El GET de comprobación intermedio aún no mostraba la primera (retraso de la API), así que el reintento creó un DUPLICADO: urn:li:share:7535617832076791808 (primera) y urn:li:share:7535617894504816640 (duplicado). Hay que borrar el duplicado a mano.
 - Tareas de Zapier usadas hoy: 0 facturadas según Zapier.
 - Intervención manual necesaria: sí (borrar el duplicado en LinkedIn).
+
+## 2026-12-07 (lunes) · Revisión semanal, segundo disparo (10:10 Madrid)
+- Ya hecha a las 09:15; solo se intentó completar lo n/d. Seguidores: 0 (sin confirmar). Por publicación: sigue n/d (ugcPosts rechazado). Sin comentarios que responder. Evaluación de 4 semanas: no procede (antes del 21/12).
+- Tareas de Zapier: 6 llamadas GET (billingTasksUsed=0).
+- Intervención manual necesaria: sí. Borrar los duplicados del 06/12 y del 07/12 (09:15) y mirar métricas por publicación en el administrador de la página.
