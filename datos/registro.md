@@ -218,3 +218,14 @@
 - Ya hecha a las 09:15; solo se intentó completar lo n/d. Seguidores: 0 (sin confirmar). Por publicación: sigue n/d (ugcPosts rechazado). Sin comentarios que responder. Evaluación de 4 semanas: no procede (antes del 21/12).
 - Tareas de Zapier: 6 llamadas GET (billingTasksUsed=0).
 - Intervención manual necesaria: sí. Borrar los duplicados del 06/12 y del 07/12 (09:15) y mirar métricas por publicación en el administrador de la página.
+
+## 2026-12-08 (martes) · inicio 19:32 → publicación 22:31 (Madrid) · NUBE
+- Fuentes consultadas: 13 consultas WebSearch y 8 a HN; Gallup 30/11 (original), Allwork.Space 1/12, Berkeley Haas, HCA Mag/Infinite Potential, Forbes 7/12 (solo buscador, no citada). Conversación: HN "Ask HN: I'm Burned Out" 243 puntos y 151 comentarios (captura 2026-12-08 ~18:33 UTC). Sin análisis de publicaciones de LinkedIn de terceros (modo gratuito).
+- Ventana: 7 días (poca novedad en 24-48 h).
+- Tema seleccionado: burnout, implicación frente a horas; 22/25 (detalle en datos/investigacion/2026-12-08.md).
+- Enfoque original de PuntoBEC: no solo recortar horas, cambiar qué tareas cansan; registro diario de energía.
+- Conversación que se busca provocar: qué tarea agota más de lo que justifican sus horas.
+- Imagen: estilo barras, tema oscuro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-08.png
+- Publicación: pendiente de la rutina de publicación.
+- Tareas de Zapier usadas hoy: 0
+- Intervención manual necesaria: sí, la de siempre (borrar duplicados del 06 y 07/12).
