@@ -226,6 +226,6 @@
 - Enfoque original de PuntoBEC: no solo recortar horas, cambiar qué tareas cansan; registro diario de energía.
 - Conversación que se busca provocar: qué tarea agota más de lo que justifican sus horas.
 - Imagen: estilo barras, tema oscuro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-08.png
-- Publicación: pendiente de la rutina de publicación.
+- Publicación: VERIFICADA (urn:li:share:7536180770403586048, 22:31 Madrid, imagen sí; comprobada con GET a la API).
 - Tareas de Zapier usadas hoy: 0
 - Intervención manual necesaria: sí, la de siempre (borrar duplicados del 06 y 07/12).
