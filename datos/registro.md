@@ -229,3 +229,14 @@
 - Publicación: VERIFICADA (urn:li:share:7536180770403586048, 22:31 Madrid, imagen sí; comprobada con GET a la API).
 - Tareas de Zapier usadas hoy: 0
 - Intervención manual necesaria: sí, la de siempre (borrar duplicados del 06 y 07/12).
+
+## 2026-12-09 (miércoles) · inicio 11:34 → publicación 14:33 (Madrid) · NUBE
+- Fuentes consultadas: 14 consultas WebSearch y ~20 a HN; Lumina-Gallup 2/12 (vía Inside Higher Ed, NPR y otros; original no abierto), Resume Now/Fair Play Talks 2/12, Vitality 9/12, KPMG 1/12. Conversación: HN "Ask HN: Is learning a waste of time?" 991 puntos y 876 comentarios (captura 2026-12-09 ~10:34 UTC). Sin análisis de publicaciones de LinkedIn de terceros (modo gratuito).
+- Ventana: 7 días.
+- Tema seleccionado: aprender frente a herramientas de IA; 23/25 (detalle en datos/investigacion/2026-12-09.md).
+- Enfoque original de PuntoBEC: una herramienta caduca antes que un criterio; prueba de escribir qué decisión mejorará lo aprendido.
+- Conversación que se busca provocar: qué aprendieron hace años que aún les sirve.
+- Imagen: estilo comparacion, tema claro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-09.png
+- Publicación: pendiente de la rutina de publicación.
+- Tareas de Zapier usadas hoy: 0
+- Intervención manual necesaria: no.
