@@ -240,3 +240,8 @@
 - Publicación: pendiente de la rutina de publicación.
 - Tareas de Zapier usadas hoy: 0
 - Intervención manual necesaria: no.
+
+### 2026-12-09 · Publicación (rutina de publicación)
+- Publicación: PUBLICADA y verificada por API (texto e imagen presentes, 14:33 Madrid), pero DUPLICADA: ids 7536422846688927744 y 7536422905157476352. El error "Could not find entity" ocultó una publicación que salió; el GET previo aún no la mostraba.
+- Tareas de Zapier usadas hoy: 3-4 aprox.
+- Intervención manual necesaria: sí (borrar uno de los dos duplicados en LinkedIn).
