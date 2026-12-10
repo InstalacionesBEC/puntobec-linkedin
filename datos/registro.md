@@ -245,3 +245,14 @@
 - Publicación: PUBLICADA y verificada por API (texto e imagen presentes, 14:33 Madrid), pero DUPLICADA: ids 7536422846688927744 y 7536422905157476352. El error "Could not find entity" ocultó una publicación que salió; el GET previo aún no la mostraba.
 - Tareas de Zapier usadas hoy: 3-4 aprox.
 - Intervención manual necesaria: sí (borrar uno de los dos duplicados en LinkedIn).
+
+## 2026-12-10 (jueves) · inicio 12:03 → publicación 15:03 (Madrid) · NUBE
+- Fuentes consultadas: ~22 consultas WebSearch y ~16 a HN Algolia; tornikeo.com 5/12 (original), Tech Bytes 6/12 (derivada del blog), BBB Influencer Trust Index jun 2025 (original, contexto). Conversación: HN "Your Attention Costs $100k" 1.286 puntos y 505 comentarios (captura 2026-12-10 ~11:05 UTC). Descartadas/ya tratadas: burnout HN, aprender/IA, Gallup. Reuters bloqueado, NBER caído. Sin análisis de publicaciones de LinkedIn de terceros (modo gratuito).
+- Ventana: 7 días (poca novedad en 24-48 h).
+- Tema seleccionado: alcance comprado frente a confianza (lanzamientos virales pagados en X); 23/25 (detalle en datos/investigacion/2026-12-10.md). Tarifas de la agencia y coste de caso concreto no verificados; citadas con prudencia.
+- Enfoque original de PuntoBEC: el alcance se compra, la confianza no; ejercicio de rastrear de dónde llegó cada cliente nuevo.
+- Conversación que se busca provocar: de dónde llegó su último cliente y qué hicieron para que lo recomendaran.
+- Imagen: estilo personas (7 de cada 10), tema oscuro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-10.png
+- Publicación: pendiente de la rutina de publicación.
+- Tareas de Zapier usadas hoy: 0
+- Intervención manual necesaria: no.
