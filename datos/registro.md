@@ -253,6 +253,6 @@
 - Enfoque original de PuntoBEC: el alcance se compra, la confianza no; ejercicio de rastrear de dónde llegó cada cliente nuevo.
 - Conversación que se busca provocar: de dónde llegó su último cliente y qué hicieron para que lo recomendaran.
 - Imagen: estilo personas (7 de cada 10), tema oscuro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-10.png
-- Publicación: pendiente de la rutina de publicación.
-- Tareas de Zapier usadas hoy: 0
+- Publicación: VERIFICADA (urn:li:share:7536792848210214913, 15:04 Madrid, con imagen). La llamada a Zapier devolvió "Could not find entity" pero se publicó; comprobado por GET, sin reintento.
+- Tareas de Zapier usadas hoy: ~2 (GET de verificación)
 - Intervención manual necesaria: no.
