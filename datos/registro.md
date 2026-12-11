@@ -256,3 +256,8 @@
 - Publicación: VERIFICADA (urn:li:share:7536792848210214913, 15:04 Madrid, con imagen). La llamada a Zapier devolvió "Could not find entity" pero se publicó; comprobado por GET, sin reintento.
 - Tareas de Zapier usadas hoy: ~2 (GET de verificación)
 - Intervención manual necesaria: no.
+
+## 2026-12-11 (viernes) · publicación 15:38 (Madrid) · NUBE
+- Publicación: SIN PUBLICAR. La rutina de publicación no encontró `datos/publicaciones/2026-12-11.md`: la investigación no dejó la publicación lista. No se publicó nada.
+- Tareas de Zapier usadas hoy: 0
+- Intervención manual necesaria: revisar por qué no se ejecutó la rutina de investigación del viernes (12:38).
