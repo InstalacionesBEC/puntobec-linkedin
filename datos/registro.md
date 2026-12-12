@@ -261,3 +261,14 @@
 - Publicación: SIN PUBLICAR. La rutina de publicación no encontró `datos/publicaciones/2026-12-11.md`: la investigación no dejó la publicación lista. No se publicó nada.
 - Tareas de Zapier usadas hoy: 0
 - Intervención manual necesaria: revisar por qué no se ejecutó la rutina de investigación del viernes (12:38).
+
+## 2026-12-12 (sábado) · inicio 08:05 → publicación 11:00 (Madrid) · NUBE
+- Fuentes consultadas: 15 consultas WebSearch y ~20 a HN Algolia; ensayo nickalexander.org (HN 10/12, original), Mastroianni 8/12, CaixaBank Research 9/12; contexto: Hubstaff 2026 (HR Dive, CPA Practice Advisor, blog Hubstaff; datos de su propia herramienta), Lausana vía PsyPost 18/3/2026. Conversación: HN "Attention really is all you need" 807 puntos y 283 comentarios (captura 2026-12-12 07:06 UTC). Descartados: burnout Ask HN (tema del 8/12). Sin análisis de publicaciones de LinkedIn de terceros (modo gratuito).
+- Ventana: 7 días (sin estudios nuevos en 24-48 h). Detalle en datos/investigacion/2026-12-12.md.
+- Tema seleccionado: atención como recurso escaso; 22/25.
+- Enfoque original de PuntoBEC: si tu atención buena son 2-3 h, la pregunta es a qué las dedicas; primera hora sin notificaciones para la tarea clave.
+- Conversación que se busca provocar: a qué dedican la primera hora del día.
+- Imagen: estilo barras, tema claro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-12.png
+- Publicación: pendiente de la rutina de publicación.
+- Tareas de Zapier usadas hoy: 0
+- Intervención manual necesaria: no.
