@@ -272,3 +272,14 @@
 - Publicación: VERIFICADA (urn:li:share:7537457562607116288, 11:05 Madrid, imagen sí; comprobada con GET a la API de posts).
 - Tareas de Zapier usadas hoy: 4 (publicación 2 + verificación 2)
 - Intervención manual necesaria: no.
+
+## 2026-12-13 (domingo) · inicio 16:05 → publicación 19:00 (Madrid) · NUBE
+- Fuentes consultadas: ~18 consultas WebSearch, ~11 a HN Algolia, 12 aperturas WebFetch; KQED 7/12 sobre informe TechEquity y What We Will (373 trabajadores tech EE. UU., muestra no representativa), Eagle Hill/Ipsos 7/12 (verificado por 2 resultados), CaixaBank Research 9/12 (fuente original). Conversación: HN "Ask HN: I'm burned out" 1.162 puntos y 657 comentarios (captura 2026-12-13 15:06 UTC); HN "Is learning a waste of time?" 1.031/922. Sin análisis de publicaciones de LinkedIn de terceros (modo gratuito).
+- Ventana: 7 días (poca novedad en 24-48 h). Detalle en datos/investigacion/2026-12-13.md.
+- Tema seleccionado: la IA/herramientas aumentan carga y estrés; qué hacer con el tiempo ahorrado; 22/25.
+- Enfoque original de PuntoBEC: ahorrar una hora no es tenerla libre; decidir por escrito qué hacer con el tiempo ganado.
+- Conversación que se busca provocar: qué hacen con la hora que les ahorra una herramienta.
+- Imagen: estilo comparacion, tema oscuro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-13.png
+- Publicación: pendiente de la rutina de publicación (19:00 Madrid).
+- Tareas de Zapier usadas hoy: 0 (investigación)
+- Intervención manual necesaria: no.
