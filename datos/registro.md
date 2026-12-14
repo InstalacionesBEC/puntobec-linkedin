@@ -304,3 +304,8 @@
 - Publicación: INCIDENCIA. Publicada ~09:10 con imagen, pero DUPLICADA: ids urn:li:share:7538153303872962560 y urn:li:share:7538153357459427328. La 1ª llamada dio error "Could not find entity" pero sí publicó; el GET previo no la mostró (retraso) y el reintento duplicó.
 - Tareas de Zapier usadas hoy: 0 según billingTasksUsed (3 GET/escrituras de publicación).
 - Intervención manual necesaria: sí (borrar uno de los dos posts duplicados en LinkedIn).
+
+## 2026-12-14 (lunes) · Revisión semanal 10:10 (Madrid)
+- Métricas: 489 impresiones (319 únicas), 8 reacciones, 0 comentarios, 0 republicaciones, 5 clics, engagement 2,66 %. Sin dato por publicación ni seguidores confirmados. Detalle en datos/metricas/2026-12-14.md; aprendizajes reescritos; respuestas propuestas: ninguna (0 comentarios).
+- Tareas de Zapier usadas: 4 llamadas GET (2 con error); billingTasksUsed=0 (coste real estimado 4-8).
+- Intervención manual necesaria: sí (borrar duplicados del 13/12 y 14/12; invitar a seguir la página; apuntar métricas por publicación desde el administrador).
