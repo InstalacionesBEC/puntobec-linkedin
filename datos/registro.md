@@ -299,3 +299,8 @@
 - Publicación: pendiente de la rutina de publicación (09:00 Madrid).
 - Tareas de Zapier usadas hoy: 0 (investigación)
 - Intervención manual necesaria: no (pendiente: borrar el duplicado del 13/12).
+
+### 2026-12-14 · Publicación (rutina de PUBLICACIÓN)
+- Publicación: INCIDENCIA. Publicada ~09:10 con imagen, pero DUPLICADA: ids urn:li:share:7538153303872962560 y urn:li:share:7538153357459427328. La 1ª llamada dio error "Could not find entity" pero sí publicó; el GET previo no la mostró (retraso) y el reintento duplicó.
+- Tareas de Zapier usadas hoy: 0 según billingTasksUsed (3 GET/escrituras de publicación).
+- Intervención manual necesaria: sí (borrar uno de los dos posts duplicados en LinkedIn).
