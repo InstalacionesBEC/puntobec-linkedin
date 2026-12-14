@@ -288,3 +288,14 @@
 - Publicación: VERIFICADA con imagen, ~19:05 Madrid, pero INCIDENCIA: DUPLICADA (ids urn:li:share:7537940468471504896 y urn:li:share:7537940519830827009). Causa: error "Could not find entity" en la 1ª llamada; el GET posterior aún no mostraba la publicación.
 - Tareas de Zapier usadas hoy: ~4-6 (el contador devolvió 0)
 - Intervención manual necesaria: sí (borrar una de las dos publicaciones en LinkedIn).
+
+## 2026-12-14 (lunes) · inicio 06:10 → publicación 09:00 (Madrid) · NUBE
+- Fuentes consultadas: 16 consultas WebSearch, 11 aperturas WebFetch, consultas a HN Algolia; BLS Productivity and Costs T3 revisada 8/12 (fuente original), CaixaBank Research 9/12 (fuente original), BBVA Research 11/12 (contexto), INE avance T3 30/10 (contexto). Conversación: HN "Ask HN: Where Is the AI Productivity?" 39 puntos, 97 comentarios (captura 2026-12-14 ~05:12 UTC). Sin análisis de publicaciones de LinkedIn de terceros (modo gratuito).
+- Ventana: 7 días (poca novedad en 24-48 h). Detalle en datos/investigacion/2026-12-14.md. Nota: el reloj del entorno marcó pocos minutos de investigación.
+- Tema seleccionado: la productividad sube pero no reparte la mejora sola; ingresos vs tiempo; 20/25. Descartados burnout y atención por repetir tema reciente.
+- Enfoque original de PuntoBEC: decidir antes de empezar si la mejora será ingresos, tiempo o inversión.
+- Conversación que se busca provocar: ganar más o trabajar menos al mejorar.
+- Imagen: estilo dato (anillo 52,7 %), tema claro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-14.png
+- Publicación: pendiente de la rutina de publicación (09:00 Madrid).
+- Tareas de Zapier usadas hoy: 0 (investigación)
+- Intervención manual necesaria: no (pendiente: borrar el duplicado del 13/12).
