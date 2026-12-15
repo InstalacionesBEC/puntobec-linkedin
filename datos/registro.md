@@ -309,3 +309,14 @@
 - Métricas: 489 impresiones (319 únicas), 8 reacciones, 0 comentarios, 0 republicaciones, 5 clics, engagement 2,66 %. Sin dato por publicación ni seguidores confirmados. Detalle en datos/metricas/2026-12-14.md; aprendizajes reescritos; respuestas propuestas: ninguna (0 comentarios).
 - Tareas de Zapier usadas: 4 llamadas GET (2 con error); billingTasksUsed=0 (coste real estimado 4-8).
 - Intervención manual necesaria: sí (borrar duplicados del 13/12 y 14/12; invitar a seguir la página; apuntar métricas por publicación desde el administrador).
+
+## 2026-12-15 (martes) · inicio 19:32 → publicación 22:31 (Madrid) · NUBE
+- Fuentes consultadas: 19 consultas WebSearch, 21 aperturas WebFetch, HN Algolia; OCDE encuesta global IA 11/12 (fuente original no abrió, 403; verificado por 3 medios), Gallup-Lumina vía WLOS 8-9/12 y NPR 2/12 (verificado solo por buscador/medios), HN "Ask HN: How do I stop getting dumber" 255 puntos y 221 comentarios (captura 2026-12-15 18:31 UTC). Sin análisis de publicaciones de LinkedIn de terceros (modo gratuito). Detalle en datos/investigacion/2026-12-15.md.
+- Ventana: 7 días (poca novedad en 24-48 h). Nota: el reloj del entorno marcó pocos minutos de investigación.
+- Tema seleccionado: criterio frente a uso de IA, 21/25 (productividad IA 15/25, repetido el 14/12; burnout Gallup 12/25, fuera de ventana).
+- Enfoque original de PuntoBEC: la herramienta no sustituye el criterio; hacer la 1ª versión uno mismo y usar la herramienta para revisar.
+- Conversación que se busca provocar: qué tarea haces a propósito sin ayuda.
+- Imagen: estilo barras (68 % vs 30 %), tema oscuro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-15.png
+- Publicación: pendiente de la rutina de publicación (22:31 Madrid).
+- Tareas de Zapier usadas hoy: 0 (investigación)
+- Intervención manual necesaria: no (pendiente: borrar duplicados del 13/12 y 14/12).
