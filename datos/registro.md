@@ -317,6 +317,6 @@
 - Enfoque original de PuntoBEC: la herramienta no sustituye el criterio; hacer la 1ª versión uno mismo y usar la herramienta para revisar.
 - Conversación que se busca provocar: qué tarea haces a propósito sin ayuda.
 - Imagen: estilo barras (68 % vs 30 %), tema oscuro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-15.png
-- Publicación: pendiente de la rutina de publicación (22:31 Madrid).
-- Tareas de Zapier usadas hoy: 0 (investigación)
+- Publicación: VERIFICADA por API de LinkedIn, urn:li:share:7538717570036752386, 22:32 Madrid, con imagen sí. La llamada de Zapier devolvió 'Could not find entity' pero se publicó; no se reintentó.
+- Tareas de Zapier usadas hoy: 4 (1 publicación con error aparente + 1 GET de verificación)
 - Intervención manual necesaria: no (pendiente: borrar duplicados del 13/12 y 14/12).
