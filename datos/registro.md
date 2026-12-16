@@ -328,6 +328,6 @@
 - Enfoque original de PuntoBEC: dar destino a cada preocupación (acción o "no depende de mí").
 - Conversación que se busca provocar: cuántas horas semanales se dedican a preocuparse por el negocio.
 - Imagen: estilo pasos, tema claro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-16.png
-- Publicación: pendiente de la rutina de publicación (14:33 Madrid).
-- Tareas de Zapier usadas hoy: 0 (investigación)
+- Publicación: VERIFICADA por respuesta de Zapier (PUBLISHED, PuntoBEC, urn:li:share:7538959633139376128, 14:34 Madrid, imagen sí).
+- Tareas de Zapier usadas hoy: 2 (publicación)
 - Intervención manual necesaria: no (pendiente: borrar duplicados del 13/12 y 14/12).
