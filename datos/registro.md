@@ -320,3 +320,14 @@
 - Publicación: VERIFICADA por API de LinkedIn, urn:li:share:7538717570036752386, 22:32 Madrid, con imagen sí. La llamada de Zapier devolvió 'Could not find entity' pero se publicó; no se reintentó.
 - Tareas de Zapier usadas hoy: 4 (1 publicación con error aparente + 1 GET de verificación)
 - Intervención manual necesaria: no (pendiente: borrar duplicados del 13/12 y 14/12).
+
+## 2026-12-16 (miércoles) · inicio 11:33 → publicación 14:33 (Madrid) · NUBE
+- Fuentes consultadas: 13 consultas WebSearch, 12 aperturas WebFetch, HN Algolia; Xero State of the Owner Economy 19/11 (nota original), Gallup burnout Q3 30/11 (original), Eagle Hill 7/12 (verificado por buscador); HN "Ask HN: How do you deal with AI anxiety?" 672 puntos y 755 comentarios (captura 2026-12-16 10:34 UTC). Sin análisis de publicaciones de LinkedIn de terceros (modo gratuito). Detalle en datos/investigacion/2026-12-16.md.
+- Ventana: 7 días ampliada (poca novedad en 24-48 h); Xero queda a 27 días (límite reconocido). Nota: el reloj del entorno marcó pocos minutos de investigación.
+- Tema seleccionado: preocupación como carga oculta, 21/25 (burnout 17/25 por repetir tema).
+- Enfoque original de PuntoBEC: dar destino a cada preocupación (acción o "no depende de mí").
+- Conversación que se busca provocar: cuántas horas semanales se dedican a preocuparse por el negocio.
+- Imagen: estilo pasos, tema claro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-16.png
+- Publicación: pendiente de la rutina de publicación (14:33 Madrid).
+- Tareas de Zapier usadas hoy: 0 (investigación)
+- Intervención manual necesaria: no (pendiente: borrar duplicados del 13/12 y 14/12).
