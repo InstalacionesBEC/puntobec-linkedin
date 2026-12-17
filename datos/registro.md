@@ -340,5 +340,5 @@
 - Conversación que se busca provocar: qué has montado que nadie más usa.
 - Imagen: estilo comparacion, tema oscuro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-17.png
 - Publicación: VERIFICADA (urn:li:share:7539329589890871296, 14:04 UTC = 15:04 Madrid, imagen sí). La primera llamada de Zapier devolvió "Could not find entity" pero la publicación salió; comprobado con GET y sin reintento (sin duplicado).
-- Tareas de Zapier usadas hoy: 0 (investigación)
+- Tareas de Zapier usadas hoy: 4 (publicación 2 + GET de verificación 2)
 - Intervención manual necesaria: no (pendiente: borrar duplicados del 13/12 y 14/12).
