@@ -331,3 +331,14 @@
 - Publicación: VERIFICADA por respuesta de Zapier (PUBLISHED, PuntoBEC, urn:li:share:7538959633139376128, 14:34 Madrid, imagen sí).
 - Tareas de Zapier usadas hoy: 2 (publicación)
 - Intervención manual necesaria: no (pendiente: borrar duplicados del 13/12 y 14/12).
+
+## 2026-12-17 (jueves) · inicio 12:04 → publicación 15:03 (Madrid) · NUBE
+- Fuentes consultadas: 19 consultas WebSearch, ≥12 aperturas WebFetch (reddit, wsj, reuters y oecd.org fallaron); HN "Ask HN: Are you using your co-workers vibecoded tools?" 418 puntos y 336 comentarios (captura 2026-12-17 ~11:05 UTC, original abierto); WSJ 14/12 sobre retorno de la IA (leído en copia republicada, tovima); OECD 11/12 (verificado solo por buscador, no usado en el texto). Sin análisis de publicaciones de LinkedIn de terceros (modo gratuito). Detalle en datos/investigacion/2026-12-17.md.
+- Ventana: 7 días (poca novedad en 24-48 h). Nota: el reloj del entorno marcó pocos minutos de investigación.
+- Tema seleccionado: herramienta vs sistema, 21/25 (burnout Chile 13, Gallup 12, OECD 12).
+- Enfoque original de PuntoBEC: lo que solo usas tú ahorra tiempo a una persona; un sistema, al negocio. Prueba: escribir en 5 líneas cómo se usa.
+- Conversación que se busca provocar: qué has montado que nadie más usa.
+- Imagen: estilo comparacion, tema oscuro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-17.png
+- Publicación: pendiente de la rutina de publicación.
+- Tareas de Zapier usadas hoy: 0 (investigación)
+- Intervención manual necesaria: no (pendiente: borrar duplicados del 13/12 y 14/12).
