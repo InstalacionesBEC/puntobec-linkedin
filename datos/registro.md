@@ -339,6 +339,6 @@
 - Enfoque original de PuntoBEC: lo que solo usas tú ahorra tiempo a una persona; un sistema, al negocio. Prueba: escribir en 5 líneas cómo se usa.
 - Conversación que se busca provocar: qué has montado que nadie más usa.
 - Imagen: estilo comparacion, tema oscuro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-17.png
-- Publicación: pendiente de la rutina de publicación.
+- Publicación: VERIFICADA (urn:li:share:7539329589890871296, 14:04 UTC = 15:04 Madrid, imagen sí). La primera llamada de Zapier devolvió "Could not find entity" pero la publicación salió; comprobado con GET y sin reintento (sin duplicado).
 - Tareas de Zapier usadas hoy: 0 (investigación)
 - Intervención manual necesaria: no (pendiente: borrar duplicados del 13/12 y 14/12).
