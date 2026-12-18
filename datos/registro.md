@@ -342,3 +342,14 @@
 - Publicación: VERIFICADA (urn:li:share:7539329589890871296, 14:04 UTC = 15:04 Madrid, imagen sí). La primera llamada de Zapier devolvió "Could not find entity" pero la publicación salió; comprobado con GET y sin reintento (sin duplicado).
 - Tareas de Zapier usadas hoy: 4 (publicación 2 + GET de verificación 2)
 - Intervención manual necesaria: no (pendiente: borrar duplicados del 13/12 y 14/12).
+
+## 2026-12-18 (viernes) · inicio 12:38 → publicación 15:38 (Madrid) · NUBE
+- Fuentes consultadas: 14 consultas WebSearch, ≥20 aperturas WebFetch (reddit, reuters, wsj fallaron); Canarics 14/12 (original); HN "Ask HN: Google disabled my company's billing mail" 720 puntos y 290 comentarios y HN "AI was cheap until we couldn't work without it" 405 y 462 (captura 2026-12-18 ~11:30 UTC); ThePricer 16/12 (original). Sin análisis de publicaciones de LinkedIn de terceros (modo gratuito). Detalle en datos/investigacion/2026-12-18.md.
+- Ventana: 7 días (poca novedad en 24-48 h). Nota: el reloj del entorno marcó pocos minutos de investigación.
+- Tema seleccionado: dependencia de una sola cuenta o proveedor, 22/25 (Azores 4 días 17, "stop getting dumber" 14 por repetir tema).
+- Enfoque original de PuntoBEC: lista de qué depende de qué cuenta; copia fuera del proveedor y segundo acceso de administrador.
+- Conversación que se busca provocar: qué parte del negocio se pararía si se pierde una cuenta.
+- Imagen: estilo lista, tema claro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-18.png
+- Publicación: pendiente de la rutina de publicación.
+- Tareas de Zapier usadas hoy: 0 (investigación)
+- Intervención manual necesaria: no (pendiente: borrar duplicados del 13/12 y 14/12).
