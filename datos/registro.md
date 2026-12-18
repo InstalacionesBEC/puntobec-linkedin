@@ -350,6 +350,6 @@
 - Enfoque original de PuntoBEC: lista de qué depende de qué cuenta; copia fuera del proveedor y segundo acceso de administrador.
 - Conversación que se busca provocar: qué parte del negocio se pararía si se pierde una cuenta.
 - Imagen: estilo lista, tema claro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-18.png
-- Publicación: pendiente de la rutina de publicación.
-- Tareas de Zapier usadas hoy: 0 (investigación)
+- Publicación: VERIFICADA (urn:li:share:7539700777372741632, 15:39 Madrid, con imagen sí). La primera llamada devolvió "Could not find entity" pero salió; comprobado por GET, sin reintento ni duplicado.
+- Tareas de Zapier usadas hoy: 2 (GET de comprobación; la publicación fallida no facturó)
 - Intervención manual necesaria: no (pendiente: borrar duplicados del 13/12 y 14/12).
