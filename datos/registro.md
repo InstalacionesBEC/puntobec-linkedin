@@ -353,3 +353,14 @@
 - Publicación: VERIFICADA (urn:li:share:7539700777372741632, 15:39 Madrid, con imagen sí). La primera llamada devolvió "Could not find entity" pero salió; comprobado por GET, sin reintento ni duplicado.
 - Tareas de Zapier usadas hoy: 2 (GET de comprobación; la publicación fallida no facturó)
 - Intervención manual necesaria: no (pendiente: borrar duplicados del 13/12 y 14/12).
+
+## 2026-12-19 (sábado) · inicio 08:04 → publicación 11:00 (Madrid) · NUBE
+- Fuentes consultadas: más de 18 consultas y más de 20 páginas abiertas (detalle en datos/investigacion/2026-12-19.md). Hacker News "I don't want your Claude output" 1894 puntos y 836 comentarios (captura 19/12 ~07:05 UTC, API Algolia); Reuters vía BNN/CTV 16/12 (ansiedad por IA); Fortune/Glean 14/12 (6.000 trabajadores); contexto EY 9/12 (21.500 empleados, original verificado). Sin análisis de publicaciones de LinkedIn de terceros (modo gratuito).
+- Ventana: 7 días (12-19 dic); burnout Gallup/Eagle Hill descartado por fuera de ventana.
+- Tema seleccionado: coste de leer texto de IA ajeno (23/25; ansiedad IA 19, burnout 15, IA más justa que el jefe 15).
+- Enfoque original de PuntoBEC: la IA abarata escribir, no leer; 3 pasos antes de enviar texto hecho con IA. Sin experiencias inventadas de PuntoBEC.
+- Conversación que se busca provocar: qué hace cada uno para no trasladar trabajo extra al receptor.
+- Imagen: estilo pasos, tema oscuro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-19.png (URL responde 200).
+- Publicación: pendiente de la rutina de publicación.
+- Tareas de Zapier usadas hoy: 0 (investigación).
+- Intervención manual necesaria: no. Nota: reloj del entorno poco fiable en minutos; un curl a Algolia fue bloqueado por el entorno y se usó WebFetch.
