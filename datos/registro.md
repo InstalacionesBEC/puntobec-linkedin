@@ -372,6 +372,6 @@
 - Enfoque original de PuntoBEC: separar lo que no controlas de una acción de media hora con día y hora. Sin experiencias inventadas de PuntoBEC.
 - Conversación que se busca provocar: qué acción pequeña ayuda a preocuparse menos por lo incontrolable.
 - Imagen: estilo comparacion, tema claro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-21.png
-- Publicación: pendiente de la rutina de publicación.
-- Tareas de Zapier usadas hoy: 0 (investigación).
+- Publicación: VERIFICADA (urn:li:share:7540690036057505794, 09:10 Madrid, con imagen sí). La primera llamada devolvió "Could not find entity" pero salió; comprobado por GET, sin reintento ni duplicado.
+- Tareas de Zapier usadas hoy: 2 (GET de comprobación; la publicación fallida no facturó).
 - Intervención manual necesaria: no. Aviso: la publicación del 19/12 sigue en estado LISTA en el repositorio y no hay archivo del 20/12 aunque existe su gráfico; revisar.
