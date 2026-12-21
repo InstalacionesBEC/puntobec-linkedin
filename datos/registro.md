@@ -380,3 +380,8 @@
 - Página: 541 impresiones (351 únicas), 10 reacciones, 0 comentarios, 6 clics (+52 impresiones, +2 reacciones, +1 clic vs 14/12). Por publicación: n/d (ugcPosts también falla). 20 posts, sin duplicados; huecos 19/12 y 20/12.
 - Salidas: datos/metricas/2026-12-21.md, datos/aprendizajes.md, datos/respuestas-propuestas/2026-12-21.md, datos/evaluacion-4-semanas.md (nueva).
 - Tareas de Zapier: 4 llamadas (≈4-8 tareas). Intervención manual: sí (invitar a seguir la página, registrar métricas a mano, revisar huecos 19-20/12).
+
+## 2026-12-19 (sábado) · publicación 11:00 (Madrid) · NUBE
+- Publicación: INCIDENCIA. La rutina de publicación se activó a las 11:04 (Madrid) pero se interrumpió por un error y se reanudó el 21/12 a las 23:19, fuera de hora. No se publicó nada (no se llamó a Zapier). Estado: SIN PUBLICAR. Sin duplicados.
+- Tareas de Zapier usadas hoy: 0.
+- Intervención manual necesaria: no (hueco sin publicar; el texto sigue en datos/publicaciones/2026-12-19.md por si se quiere reutilizar).
