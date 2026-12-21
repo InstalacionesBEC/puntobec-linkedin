@@ -375,3 +375,8 @@
 - Publicación: VERIFICADA (urn:li:share:7540690036057505794, 09:10 Madrid, con imagen sí). La primera llamada devolvió "Could not find entity" pero salió; comprobado por GET, sin reintento ni duplicado.
 - Tareas de Zapier usadas hoy: 2 (GET de comprobación; la publicación fallida no facturó).
 - Intervención manual necesaria: no. Aviso: la publicación del 19/12 sigue en estado LISTA en el repositorio y no hay archivo del 20/12 aunque existe su gráfico; revisar.
+
+## 2026-12-21 (lunes) · Revisión semanal 10:10 (Madrid)
+- Página: 541 impresiones (351 únicas), 10 reacciones, 0 comentarios, 6 clics (+52 impresiones, +2 reacciones, +1 clic vs 14/12). Por publicación: n/d (ugcPosts también falla). 20 posts, sin duplicados; huecos 19/12 y 20/12.
+- Salidas: datos/metricas/2026-12-21.md, datos/aprendizajes.md, datos/respuestas-propuestas/2026-12-21.md, datos/evaluacion-4-semanas.md (nueva).
+- Tareas de Zapier: 4 llamadas (≈4-8 tareas). Intervención manual: sí (invitar a seguir la página, registrar métricas a mano, revisar huecos 19-20/12).
