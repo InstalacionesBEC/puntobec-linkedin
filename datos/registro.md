@@ -364,3 +364,14 @@
 - Publicación: pendiente de la rutina de publicación.
 - Tareas de Zapier usadas hoy: 0 (investigación).
 - Intervención manual necesaria: no. Nota: reloj del entorno poco fiable en minutos; un curl a Algolia fue bloqueado por el entorno y se usó WebFetch.
+
+## 2026-12-21 (lunes) · inicio 06:11 → publicación 09:00 (Madrid) · NUBE
+- Fuentes consultadas: ≈24 consultas WebSearch y ≈25 aperturas WebFetch (detalle en datos/investigacion/2026-12-21.md). HN "Ask HN: How do you deal with AI anxiety?" 691 puntos y 782 comentarios (captura 21/12 ~05:10 UTC, API Algolia); HN hilo del especial de The Economist 17/12 185 puntos y 522 comentarios (~05:15 UTC; Economist no abrible, verificado solo por buscador); Reuters 16/12 "AI anxiety moves from layoff worries to existential fears" vía copias (verificado solo por buscador; 43 % Modern Health). Sin análisis de publicaciones de LinkedIn de terceros (modo gratuito).
+- Ventana: 7 días (14-21 dic); poca novedad en 24-48 h. Nota: reloj del entorno marcó pocos minutos de investigación.
+- Tema seleccionado: ansiedad por IA y acción pequeña, 23/25 (burnout HN 8/12 18, Laborum Chile 11).
+- Enfoque original de PuntoBEC: separar lo que no controlas de una acción de media hora con día y hora. Sin experiencias inventadas de PuntoBEC.
+- Conversación que se busca provocar: qué acción pequeña ayuda a preocuparse menos por lo incontrolable.
+- Imagen: estilo comparacion, tema claro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-21.png
+- Publicación: pendiente de la rutina de publicación.
+- Tareas de Zapier usadas hoy: 0 (investigación).
+- Intervención manual necesaria: no. Aviso: la publicación del 19/12 sigue en estado LISTA en el repositorio y no hay archivo del 20/12 aunque existe su gráfico; revisar.
