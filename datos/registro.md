@@ -393,6 +393,6 @@
 - Enfoque original de PuntoBEC: separar lo predecible de lo preparable; decisiones reversibles y prueba de un mes.
 - Conversación que se busca provocar: qué decisión habría ido mejor probada a pequeña escala.
 - Imagen: pasos, oscuro, https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-22.png
-- Publicación: pendiente de la rutina de publicación.
-- Tareas de Zapier usadas hoy: 0
+- Publicación: VERIFICADA (urn:li:share:7541254184877297666, 22:31 Madrid, imagen sí, comprobada por API).
+- Tareas de Zapier usadas hoy: 2 (publicación; el GET de verificación consumió 0 según Zapier)
 - Intervención manual necesaria: no
