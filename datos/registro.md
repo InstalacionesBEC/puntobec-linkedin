@@ -385,3 +385,14 @@
 - Publicación: INCIDENCIA. La rutina de publicación se activó a las 11:04 (Madrid) pero se interrumpió por un error y se reanudó el 21/12 a las 23:19, fuera de hora. No se publicó nada (no se llamó a Zapier). Estado: SIN PUBLICAR. Sin duplicados.
 - Tareas de Zapier usadas hoy: 0.
 - Intervención manual necesaria: no (hueco sin publicar; el texto sigue en datos/publicaciones/2026-12-19.md por si se quiere reutilizar).
+
+## 2026-12-22 (martes) · inicio 19:31 → publicación 22:31 (Madrid) · NUBE
+- Fuentes consultadas: 14 consultas de búsqueda y ≈19 aperturas. Robert Half 16/12 (HR Dive, CPA Practice Advisor, HR Reporter); US Chamber/Justworks 16/12 (verificado solo por buscador); HN Ask predicciones 2027: 787 pts, 1673 com (18:35 UTC 22/12). Novuna (un solo medio) y Gallup 30/11 descartados. Sin análisis de publicaciones de LinkedIn de terceros (modo gratuito).
+- Ventana: 7 días (15-22 dic).
+- Tema seleccionado y motivo: planear 2027 sin adivinar, 24/25 (mayor debate demostrable).
+- Enfoque original de PuntoBEC: separar lo predecible de lo preparable; decisiones reversibles y prueba de un mes.
+- Conversación que se busca provocar: qué decisión habría ido mejor probada a pequeña escala.
+- Imagen: pasos, oscuro, https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-22.png
+- Publicación: pendiente de la rutina de publicación.
+- Tareas de Zapier usadas hoy: 0
+- Intervención manual necesaria: no
