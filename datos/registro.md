@@ -396,3 +396,14 @@
 - Publicación: VERIFICADA (urn:li:share:7541254184877297666, 22:31 Madrid, imagen sí, comprobada por API).
 - Tareas de Zapier usadas hoy: 2 (publicación; el GET de verificación consumió 0 según Zapier)
 - Intervención manual necesaria: no
+
+## 2026-12-23 (miércoles) · inicio 11:34 → publicación 14:33 (Madrid) · NUBE
+- Fuentes consultadas: 21 consultas WebSearch y ≈16 WebFetch (detalle en datos/investigacion/2026-12-23.md). EY Work Reimagined 9/12 (fuente original abierta) e IT Brief 18/12; Hacker News 21/12: hilo EY 343 puntos y 224 comentarios, "where is all the improvement" 325 y 422 (capturas 23/12 ~10:30 UTC). Reddit inaccesible. Sin análisis de publicaciones de LinkedIn de terceros (modo gratuito).
+- Ventana: 7 días (16-23 dic); poca novedad en 24-48 h. El reloj del entorno marcó ~2 min de investigación.
+- Tema seleccionado: IA sin rediseño del trabajo, 21/25 (descanso en vacaciones 16, "stop getting dumber" 17).
+- Enfoque original de PuntoBEC: eliminar un paso del proceso antes de añadir herramienta. Sin experiencias inventadas.
+- Conversación que se busca provocar: qué paso eliminado aceleró más que una herramienta.
+- Imagen: estilo barras, tema claro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-23.png
+- Publicación: pendiente de la rutina de publicación.
+- Tareas de Zapier usadas hoy: 0 (investigación).
+- Intervención manual necesaria: no. Aviso: 3 temas seguidos con IA de fondo (19, 21, 23/12); variar mañana.
