@@ -404,6 +404,6 @@
 - Enfoque original de PuntoBEC: eliminar un paso del proceso antes de añadir herramienta. Sin experiencias inventadas.
 - Conversación que se busca provocar: qué paso eliminado aceleró más que una herramienta.
 - Imagen: estilo barras, tema claro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-23.png
-- Publicación: pendiente de la rutina de publicación.
-- Tareas de Zapier usadas hoy: 0 (investigación).
+- Publicación: VERIFICADA (urn:li:share:7541496310470766593, 14:33 Madrid, imagen sí).
+- Tareas de Zapier usadas hoy: 2 (publicación; verificación GET 0 según Zapier).
 - Intervención manual necesaria: no. Aviso: 3 temas seguidos con IA de fondo (19, 21, 23/12); variar mañana.
