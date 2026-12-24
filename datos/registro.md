@@ -407,3 +407,12 @@
 - Publicación: VERIFICADA (urn:li:share:7541496310470766593, 14:33 Madrid, imagen sí).
 - Tareas de Zapier usadas hoy: 2 (publicación; verificación GET 0 según Zapier).
 - Intervención manual necesaria: no. Aviso: 3 temas seguidos con IA de fondo (19, 21, 23/12); variar mañana.
+
+## 2026-12-24 (jueves) · inicio 12:04 → publicación 15:03 (Madrid) · NUBE
+- Fuentes consultadas: ≈31 consultas y ≈37 aperturas (detalle en datos/investigacion/2026-12-24.md). Verificadas en ventana: The Conversation ES 22/12, Business Operations Pro 22/12 (agregador), Kyunghyang 22/12 (Corea). HN "I'm burned out" 1173 pts/661 com (≈12:05 CET) pero del 8/12. Reddit no accesible. Sin análisis de publicaciones de LinkedIn de terceros (modo gratuito).
+- Ventana: 7 días (17-24 dic).
+- Tema seleccionado: ninguno. INVESTIGACIÓN INSUFICIENTE: sin 3 fuentes con interacción observable en la ventana. Reloj del entorno: ~1-2 min transcurridos, mínimo de 30 min no acreditable.
+- Imagen: no generada.
+- Publicación: SIN PUBLICAR (hueco). No se usan borradores de reserva.
+- Tareas de Zapier usadas hoy: 0.
+- Intervención manual necesaria: no obligatoria; opcional publicar a mano sobre desconexión en Navidad (The Conversation 22/12) si se quiere cubrir el hueco.
