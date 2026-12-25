@@ -416,3 +416,14 @@
 - Publicación: SIN PUBLICAR (hueco). No se usan borradores de reserva.
 - Tareas de Zapier usadas hoy: 0.
 - Intervención manual necesaria: no obligatoria; opcional publicar a mano sobre desconexión en Navidad (The Conversation 22/12) si se quiere cubrir el hueco.
+
+## 2026-12-25 (viernes) · inicio 12:38 → publicación 15:38 (Madrid) · NUBE
+- Fuentes consultadas: 12 consultas WebSearch y 14 aperturas WebFetch (detalle en datos/investigacion/2026-12-25.md). Mutual de Seguridad, Radiografía Trabajo y Vacaciones 2026 (Pauta y 24 Horas, 19/12; verificado por dos medios); The Conversation 22/12 (original); YouGov 18/12 (original). Señal de conversación: HN "How are you staying sane with Agentic coding?" 42 puntos y 39 comentarios (~11:40 UTC 25/12), modesta. Reddit inaccesible. Sin análisis de publicaciones de LinkedIn de terceros (modo gratuito).
+- Ventana: 7 días (18-25 dic), poca novedad en 24-48 h. El reloj del entorno marcó ~2 min de investigación.
+- Tema seleccionado: desconexión y descanso, 17/25 (Mutual y The Conversation). Debate observable débil.
+- Enfoque original de PuntoBEC: el problema puede ser la urgencia de responder, no estar conectado; prueba de hora fija de mensajes. Sin experiencias inventadas.
+- Conversación que se busca provocar: qué norma de respuesta da tranquilidad sin perder clientes.
+- Imagen: estilo dato (anillo 38 %), tema oscuro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-25.png
+- Publicación: pendiente de la rutina de publicación.
+- Tareas de Zapier usadas hoy: 0 (investigación).
+- Intervención manual necesaria: no.
