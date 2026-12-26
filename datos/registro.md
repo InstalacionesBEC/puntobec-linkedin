@@ -432,3 +432,14 @@
 - Publicación: INCIDENCIA. Publicada con imagen a las 15:39 (urn:li:share:7542237477567365120), pero hay DUPLICADO (urn:li:share:7542237426916671488). La primera llamada dio "Could not find entity"; el GET de comprobación no la vio aún (retraso de indexación); el reintento duplicó.
 - Tareas de Zapier usadas hoy: 3 acciones LinkedIn con GET (aprox. 6)
 - Intervención manual necesaria: sí (borrar un duplicado en LinkedIn)
+
+## 2026-12-26 (sábado) · inicio 08:05 → publicación 11:00 (Madrid) · NUBE
+- Fuentes consultadas: ≈30 consultas WebSearch y ≈24 WebFetch (detalle en datos/investigacion/2026-12-26.md). Construction Physics 23/12 (original); UEA/Kassel 22/12 (Phys.org y Europa Wire); The Conversation 22/12 y Wolters Kluwer 21/12 (verificado solo por buscador). Señal: HN hilo Construction Physics 124 puntos y 175 comentarios (~07:05 UTC 26/12). Reddit no accesible. Sin análisis de publicaciones de LinkedIn de terceros (modo gratuito).
+- Ventana: 7 días (19-26 dic); poca novedad en 24-48 h.
+- Tema seleccionado: tecnología vs esperas/coordinación en obra, 21/25 (bienestar desigual 14, burnout 13, autónomos 12).
+- Enfoque original de PuntoBEC: apuntar las esperas antes de comprar herramienta. Sin experiencias inventadas.
+- Conversación que se busca provocar: qué espera cuesta más tiempo y no la ha resuelto ninguna herramienta.
+- Imagen: estilo comparacion, tema claro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-26.png
+- Publicación: pendiente de la rutina de publicación.
+- Tareas de Zapier usadas hoy: 0 (investigación).
+- Intervención manual necesaria: no. Recordatorio: borrar a mano el duplicado del 25/12.
