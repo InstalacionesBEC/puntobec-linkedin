@@ -361,7 +361,7 @@
 - Enfoque original de PuntoBEC: la IA abarata escribir, no leer; 3 pasos antes de enviar texto hecho con IA. Sin experiencias inventadas de PuntoBEC.
 - Conversación que se busca provocar: qué hace cada uno para no trasladar trabajo extra al receptor.
 - Imagen: estilo pasos, tema oscuro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-19.png (URL responde 200).
-- Publicación: pendiente de la rutina de publicación.
+- Publicación: VERIFICADA (urn:li:share:7542530965559148544, 11:05 Madrid, imagen sí; comprobada por API).
 - Tareas de Zapier usadas hoy: 0 (investigación).
 - Intervención manual necesaria: no. Nota: reloj del entorno poco fiable en minutos; un curl a Algolia fue bloqueado por el entorno y se usó WebFetch.
 
@@ -424,7 +424,7 @@
 - Enfoque original de PuntoBEC: el problema puede ser la urgencia de responder, no estar conectado; prueba de hora fija de mensajes. Sin experiencias inventadas.
 - Conversación que se busca provocar: qué norma de respuesta da tranquilidad sin perder clientes.
 - Imagen: estilo dato (anillo 38 %), tema oscuro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-25.png
-- Publicación: pendiente de la rutina de publicación.
+- Publicación: VERIFICADA (urn:li:share:7542530965559148544, 11:05 Madrid, imagen sí; comprobada por API).
 - Tareas de Zapier usadas hoy: 0 (investigación).
 - Intervención manual necesaria: no.
 
@@ -440,6 +440,6 @@
 - Enfoque original de PuntoBEC: apuntar las esperas antes de comprar herramienta. Sin experiencias inventadas.
 - Conversación que se busca provocar: qué espera cuesta más tiempo y no la ha resuelto ninguna herramienta.
 - Imagen: estilo comparacion, tema claro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-26.png
-- Publicación: pendiente de la rutina de publicación.
-- Tareas de Zapier usadas hoy: 0 (investigación).
+- Publicación: VERIFICADA (urn:li:share:7542530965559148544, 11:05 Madrid, imagen sí; comprobada por API).
+- Tareas de Zapier usadas hoy: 0 según billingTasksUsed (publicación y verificación).
 - Intervención manual necesaria: no. Recordatorio: borrar a mano el duplicado del 25/12.
