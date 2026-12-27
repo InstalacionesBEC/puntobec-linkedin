@@ -443,3 +443,14 @@
 - Publicación: VERIFICADA (urn:li:share:7542530965559148544, 11:05 Madrid, imagen sí; comprobada por API).
 - Tareas de Zapier usadas hoy: 0 según billingTasksUsed (publicación y verificación).
 - Intervención manual necesaria: no. Recordatorio: borrar a mano el duplicado del 25/12.
+
+## 2026-12-27 (domingo) · inicio 16:06 → publicación 19:00 (Madrid) · NUBE
+- Fuentes consultadas: ≈26 consultas WebSearch y ≈22 aperturas (detalle en datos/investigacion/2026-12-27.md). Computrabajo, Indicador del Empleo 23/12 (verificado solo por buscador, comunicado replicado); Lyreco vía Interempresas 21/12 (secundaria); HN "skills 2027" 53 puntos/64 comentarios (captura 27/12 ~15:00 UTC). Sin análisis de publicaciones de LinkedIn de terceros (modo gratuito).
+- Ventana: 7 días (20-27 dic); poca novedad en 24-48 h.
+- Tema seleccionado: habilidades para 2027, una sola y no una lista, 20/25 (Lean Startup 16, IA y empleo 15). Mínimo de fuentes justo: fuentes 1 y 2 débiles.
+- Enfoque original de PuntoBEC: elegir una habilidad por trimestre y quitar algo de la agenda para hacerle sitio. Sin experiencias inventadas.
+- Conversación que se busca provocar: qué habilidad se aprendió de verdad y qué se dejó de hacer para encontrar el tiempo.
+- Imagen: estilo barras, tema oscuro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-27.png
+- Publicación: pendiente de la rutina de publicación.
+- Tareas de Zapier usadas hoy: 0 (investigación).
+- Intervención manual necesaria: no. Recordatorio: borrar a mano el duplicado del 25/12.
