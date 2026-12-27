@@ -451,6 +451,6 @@
 - Enfoque original de PuntoBEC: elegir una habilidad por trimestre y quitar algo de la agenda para hacerle sitio. Sin experiencias inventadas.
 - Conversación que se busca provocar: qué habilidad se aprendió de verdad y qué se dejó de hacer para encontrar el tiempo.
 - Imagen: estilo barras, tema oscuro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-27.png
-- Publicación: pendiente de la rutina de publicación.
-- Tareas de Zapier usadas hoy: 0 (investigación).
+- Publicación: VERIFICADA (urn:li:share:7543013928688066562, 19:04 Madrid, imagen sí).
+- Tareas de Zapier usadas hoy: 4 (publicación + verificación).
 - Intervención manual necesaria: no. Recordatorio: borrar a mano el duplicado del 25/12.
