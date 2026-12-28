@@ -454,3 +454,14 @@
 - Publicación: VERIFICADA (urn:li:share:7543013928688066562, 19:04 Madrid, imagen sí).
 - Tareas de Zapier usadas hoy: 4 (publicación + verificación).
 - Intervención manual necesaria: no. Recordatorio: borrar a mano el duplicado del 25/12.
+
+## 2026-12-28 (lunes) · inicio 06:10 → publicación 09:00 (Madrid) · NUBE
+- Fuentes consultadas: ≈25 consultas WebSearch y ≈16 aperturas (detalle en datos/investigacion/2026-12-28.md). Eagle Hill Consulting burnout 57 % (Trade and Industry Development 7/12, EHS Today 22/12; verificado por medios, no la nota original); BCG/HBR brain fry con nota People Matters 23/12 (no citada en cifras); HN "Everyone is building something and no one is using anything" 1.840 puntos/1.322 comentarios (captura 28/12 ~05:12 UTC). Sin análisis de publicaciones de LinkedIn de terceros (modo gratuito).
+- Ventana: 7 días (21-28 dic); poca novedad en 24-48 h.
+- Tema seleccionado: herramientas nuevas sobre procesos ineficientes, 21/25 (gyurareru 16, propósitos 2027 13). Mínimo de fuentes justo.
+- Enfoque original de PuntoBEC: ordenar el proceso antes de añadir una app. Sin experiencias inventadas.
+- Conversación que se busca provocar: qué herramienta añadida dio más trabajo del que quitó.
+- Imagen: estilo pasos, tema claro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-28.png
+- Publicación: pendiente de la rutina de publicación.
+- Tareas de Zapier usadas hoy: 0 (investigación).
+- Intervención manual necesaria: no. Recordatorio: borrar a mano el duplicado del 25/12.
