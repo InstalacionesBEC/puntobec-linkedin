@@ -465,3 +465,8 @@
 - Publicación: pendiente de la rutina de publicación.
 - Tareas de Zapier usadas hoy: 0 (investigación).
 - Intervención manual necesaria: no. Recordatorio: borrar a mano el duplicado del 25/12.
+
+### 2026-12-28 · Revisión semanal (lunes)
+- Totales de la página: 596 impresiones (397 únicas), 10 reacciones, 0 comentarios, 0 republicaciones, 6 clics, 0 seguidores. Semana: +55 impresiones, 0 reacciones. Por publicación: n/d. Archivos: datos/metricas/2026-12-28.md, datos/aprendizajes.md, datos/respuestas-propuestas/2026-12-28.md. La evaluación de 4 semanas ya existía.
+- Tareas de Zapier usadas hoy: 3 llamadas GET (billingTasksUsed 0; coste estimado 3-6).
+- Intervención manual necesaria: sí (invitar a seguir la página; borrar el duplicado del 25/12; apuntar métricas por publicación a mano).
