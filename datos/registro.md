@@ -462,8 +462,8 @@
 - Enfoque original de PuntoBEC: ordenar el proceso antes de añadir una app. Sin experiencias inventadas.
 - Conversación que se busca provocar: qué herramienta añadida dio más trabajo del que quitó.
 - Imagen: estilo pasos, tema claro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-28.png
-- Publicación: pendiente de la rutina de publicación.
-- Tareas de Zapier usadas hoy: 0 (investigación).
+- Publicación: VERIFICADA (urn:li:share:7543226738282131457, 09:10 Madrid, imagen sí).
+- Tareas de Zapier usadas hoy: 4 (1 publicación + 1 verificación; la API indicó 0 facturadas).
 - Intervención manual necesaria: no. Recordatorio: borrar a mano el duplicado del 25/12.
 
 ### 2026-12-28 · Revisión semanal (lunes)
