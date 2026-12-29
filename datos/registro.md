@@ -478,6 +478,6 @@
 - Enfoque original de PuntoBEC: aclarar que el 32 es suma de actividades solapadas; lectura propia sobre el hueco que deja una herramienta y tres pruebas prácticas.
 - Conversación que se busca provocar: qué hace cada persona para desconectar.
 - Imagen: estilo comparacion, tema oscuro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-29.png
-- Publicación: pendiente de la rutina de publicación.
-- Tareas de Zapier usadas hoy: 0 (investigación).
+- Publicación: VERIFICADA (id urn:li:share:7543790929577496578, 22:31 Madrid, imagen sí).
+- Tareas de Zapier usadas hoy: 1 publicación + 1 GET de verificación (billingTasksUsed 0; coste estimado 3-4).
 - Intervención manual necesaria: no.
