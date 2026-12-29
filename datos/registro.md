@@ -470,3 +470,14 @@
 - Totales de la página: 596 impresiones (397 únicas), 10 reacciones, 0 comentarios, 0 republicaciones, 6 clics, 0 seguidores. Semana: +55 impresiones, 0 reacciones. Por publicación: n/d. Archivos: datos/metricas/2026-12-28.md, datos/aprendizajes.md, datos/respuestas-propuestas/2026-12-28.md. La evaluación de 4 semanas ya existía.
 - Tareas de Zapier usadas hoy: 3 llamadas GET (billingTasksUsed 0; coste estimado 3-6).
 - Intervención manual necesaria: sí (invitar a seguir la página; borrar el duplicado del 25/12; apuntar métricas por publicación a mano).
+
+## 2026-12-29 (martes) · inicio 19:31 → publicación 22:31 (Madrid) · NUBE
+- Fuentes consultadas: 17 consultas de búsqueda; 19 fuentes abiertas. Informe Activate Consulting Technology & Media Outlook 2027, verificado solo por medios (Gizmodo 26/12, Olhar Digital 26/12, Vedomosti 27/12; WSJ original no accesible). Hacker News "I'm Exhausted": 2.086 puntos y 870 comentarios (captura 29/12 ~18:35 UTC, Algolia); "Doomerism is more exhausting than AI": 65 puntos, 43 comentarios. Otras revisadas: Laborum Chile (3/12), Xero (20/11), El Español (24/12). Sin análisis de publicaciones de LinkedIn de terceros (modo gratuito).
+- Ventana: ampliada a 7 días (poco material verificable en 24-48 h).
+- Tema seleccionado: sobrecarga y cansancio por multitarea digital (el "día de 32 horas"); puntuación 23/25 frente a 17 (Doomerism) y 11-12 del resto. Mínimo de 3 fuentes cumplido de forma ajustada; el reloj del entorno marcó poco tiempo de investigación pese a superar consultas y fuentes mínimas.
+- Enfoque original de PuntoBEC: aclarar que el 32 es suma de actividades solapadas; lectura propia sobre el hueco que deja una herramienta y tres pruebas prácticas.
+- Conversación que se busca provocar: qué hace cada persona para desconectar.
+- Imagen: estilo comparacion, tema oscuro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-29.png
+- Publicación: pendiente de la rutina de publicación.
+- Tareas de Zapier usadas hoy: 0 (investigación).
+- Intervención manual necesaria: no.
