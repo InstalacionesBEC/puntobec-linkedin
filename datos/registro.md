@@ -481,3 +481,14 @@
 - Publicación: VERIFICADA (id urn:li:share:7543790929577496578, 22:31 Madrid, imagen sí).
 - Tareas de Zapier usadas hoy: 1 publicación + 1 GET de verificación (billingTasksUsed 0; coste estimado 3-4).
 - Intervención manual necesaria: no.
+
+## 2026-12-30 (miércoles) · inicio 11:33 → publicación 14:33 (Madrid) · NUBE
+- Fuentes consultadas: 15 consultas de búsqueda; 14 fuentes abiertas (detalle en datos/investigacion/2026-12-30.md). DAK/Forsa Alemania vía The Munich Eye 28/12 (verificado solo por medios); Ipsos Predicciones 2027 vía Diario en Positivo 30/12 e Infobae 28/12; YouGov 29/12 (original). Hacker News "Best short but information dense books?": 583 puntos y 383 comentarios (captura 30/12 ~10:35 UTC, Algolia). Reddit no accesible. Sin análisis de publicaciones de LinkedIn de terceros (modo gratuito).
+- Ventana: ampliada a 7 días (poca novedad en 24-48 h).
+- Tema seleccionado: propósitos 2027 que restan (reducir estrés, desconectar), 20/25 frente a 16 (deskilling IA) y ≤12 el resto.
+- Enfoque original de PuntoBEC: un propósito que resta libera sitio; prueba de una semana quitando una sola cosa. Sin experiencias inventadas.
+- Conversación que se busca provocar: qué dejó de hacer cada persona en el trabajo sin echarlo de menos.
+- Imagen: estilo barras, tema claro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-30.png
+- Publicación: pendiente de la rutina de publicación.
+- Tareas de Zapier usadas hoy: 0 por ahora.
+- Intervención manual necesaria: no.
