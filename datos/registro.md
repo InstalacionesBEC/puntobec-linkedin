@@ -492,3 +492,6 @@
 - Publicación: pendiente de la rutina de publicación.
 - Tareas de Zapier usadas hoy: 0 por ahora.
 - Intervención manual necesaria: no.
+- Publicación (30/12, completado por la rutina de publicación): INCIDENCIA. Publicada a las 14:33 con imagen (urn:li:share:7544033046232993793), pero la primera llamada devolvió error y el GET inmediato no la vio; el reintento creó un DUPLICADO (urn:li:share:7544033101992075264). Lección: el GET puede tardar en reflejar la publicación; tras un error de Zapier, esperar unos segundos y repetir el GET antes de reintentar.
+- Tareas de Zapier usadas hoy: 4 (2 publicaciones + 2 GET aprox.)
+- Intervención manual necesaria: sí, borrar el duplicado en LinkedIn.
