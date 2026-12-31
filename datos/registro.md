@@ -506,3 +506,5 @@
 - Publicación: pendiente de la rutina de publicación.
 - Tareas de Zapier usadas hoy: 0 por ahora.
 - Intervención manual necesaria: no.
+
+- Publicación 2026-12-31: INCIDENCIA. Publicada 15:04 Madrid con imagen, pero DUPLICADA: ids urn:li:share:7544403000723845120 y urn:li:share:7544403057942380545 (error de Zapier "Could not find entity" en la 1.ª llamada; el GET inmediato no la listó). Tareas de Zapier usadas hoy: 0 facturadas según respuesta. Intervención manual necesaria: sí, borrar un duplicado.
