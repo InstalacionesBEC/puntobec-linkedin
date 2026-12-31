@@ -495,3 +495,14 @@
 - Publicación (30/12, completado por la rutina de publicación): INCIDENCIA. Publicada a las 14:33 con imagen (urn:li:share:7544033046232993793), pero la primera llamada devolvió error y el GET inmediato no la vio; el reintento creó un DUPLICADO (urn:li:share:7544033101992075264). Lección: el GET puede tardar en reflejar la publicación; tras un error de Zapier, esperar unos segundos y repetir el GET antes de reintentar.
 - Tareas de Zapier usadas hoy: 4 (2 publicaciones + 2 GET aprox.)
 - Intervención manual necesaria: sí, borrar el duplicado en LinkedIn.
+
+## 2026-12-31 (jueves) · inicio 12:03 → publicación 15:03 (Madrid) · NUBE
+- Fuentes consultadas: 14 consultas de búsqueda; 11 artículos abiertos (detalle en datos/investigacion/2026-12-31.md). Nippon.com sobre gyurareru (fuente abierta, confirmada por buscador); Shōgakukan -zukare (verificado solo por buscador: Nippon.com y otro resultado); conversación: Hacker News 580 puntos y 282 comentarios, captura 31/12 ~11:05 UTC. Sin análisis de publicaciones de LinkedIn de terceros (modo gratuito).
+- Ventana: ampliada a 7 días (poca novedad en 24-48 h).
+- Tema seleccionado: palabras del año en Japón, miedo a la IA frente a fatiga, 21/25 frente a 17 (Nate Silver) y ≤12 el resto.
+- Enfoque original de PuntoBEC: separar miedo y cansancio; probar una herramienta en una sola tarea y medir el tiempo. Sin experiencias inventadas.
+- Conversación que se busca provocar: qué tarea delegada en una herramienta ahorró tiempo de verdad.
+- Imagen: estilo comparacion, tema oscuro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2026-12-31.png
+- Publicación: pendiente de la rutina de publicación.
+- Tareas de Zapier usadas hoy: 0 por ahora.
+- Intervención manual necesaria: no.
