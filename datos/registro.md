@@ -508,3 +508,14 @@
 - Intervención manual necesaria: no.
 
 - Publicación 2026-12-31: INCIDENCIA. Publicada 15:04 Madrid con imagen, pero DUPLICADA: ids urn:li:share:7544403000723845120 y urn:li:share:7544403057942380545 (error de Zapier "Could not find entity" en la 1.ª llamada; el GET inmediato no la listó). Tareas de Zapier usadas hoy: 0 facturadas según respuesta. Intervención manual necesaria: sí, borrar un duplicado.
+
+## 2027-01-01 (viernes) · inicio 12:38 → publicación 15:38 (Madrid) · NUBE
+- Fuentes consultadas: 16 consultas de búsqueda y 8 a la API de Hacker News; 14 fuentes abiertas (detalle en datos/investigacion/2027-01-01.md). Hacker News Ask HN "How are you hoping to build a business in the AI era?": 242 puntos y 399 comentarios (captura 01/01 11:41 UTC); HN "Tell HN: I am still not convinced": 310 puntos y 273 comentarios; TechCrunch 28/12 (original, WebFetch). Sin análisis de publicaciones de LinkedIn de terceros (modo gratuito).
+- Ventana: ampliada a 7 días (poca novedad en 24-48 h).
+- Tema seleccionado: negocio en la era de la IA, construir es barato y que te elijan no, 24/25 frente a 14 (cuotas autónomos) y ≤12 el resto.
+- Enfoque original de PuntoBEC: si construir se abarata, escasean atención y confianza; prueba de una semana preguntando a clientes cómo te encontraron. Sin experiencias inventadas.
+- Conversación que se busca provocar: qué hizo que un cliente eligiera a cada persona frente a otro igual de bueno.
+- Imagen: estilo pasos, tema claro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2027-01-01.png
+- Publicación: pendiente de la rutina de publicación.
+- Tareas de Zapier usadas hoy: 0 por ahora.
+- Intervención manual necesaria: no (sigue pendiente borrar duplicados del 25/12, 30/12 y 31/12).
