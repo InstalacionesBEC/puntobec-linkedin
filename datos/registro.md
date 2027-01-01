@@ -516,6 +516,6 @@
 - Enfoque original de PuntoBEC: si construir se abarata, escasean atención y confianza; prueba de una semana preguntando a clientes cómo te encontraron. Sin experiencias inventadas.
 - Conversación que se busca provocar: qué hizo que un cliente eligiera a cada persona frente a otro igual de bueno.
 - Imagen: estilo pasos, tema claro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2027-01-01.png
-- Publicación: pendiente de la rutina de publicación.
-- Tareas de Zapier usadas hoy: 0 por ahora.
+- Publicación: VERIFICADA (urn:li:share:7544774158430265344, 15:38 Madrid, imagen sí; comprobada por GET a la API, sin duplicado).
+- Tareas de Zapier usadas hoy: 0 facturadas según respuesta (1 publicación + 1 GET).
 - Intervención manual necesaria: no (sigue pendiente borrar duplicados del 25/12, 30/12 y 31/12).
