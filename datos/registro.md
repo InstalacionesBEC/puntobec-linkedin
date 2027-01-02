@@ -519,3 +519,14 @@
 - Publicación: VERIFICADA (urn:li:share:7544774158430265344, 15:38 Madrid, imagen sí; comprobada por GET a la API, sin duplicado).
 - Tareas de Zapier usadas hoy: 0 facturadas según respuesta (1 publicación + 1 GET).
 - Intervención manual necesaria: no (sigue pendiente borrar duplicados del 25/12, 30/12 y 31/12).
+
+## 2027-01-02 (sábado) · inicio 08:05 → publicación 11:00 (Madrid) · NUBE
+- Fuentes consultadas: 13 consultas de búsqueda y 9 a la API de Hacker News; 12 fuentes abiertas (detalle en datos/investigacion/2027-01-02.md). HN "How has your attention span changed in 2026?": 60 puntos y 62 comentarios (captura 02/01 07:06 UTC); Bookcelerator (datos biblioteca de Seattle, 01/01); Il Foglio sobre Nature (verificado solo por buscador). Sin análisis de publicaciones de LinkedIn de terceros (modo gratuito).
+- Ventana: ampliada a 7 días (poca novedad en 24-48 h).
+- Tema seleccionado: atención y entorno frente a voluntad en enero, 23/25 frente a 17 y ≤16 el resto.
+- Enfoque original de PuntoBEC: cambiar el entorno, no la voluntad; un solo cambio esta semana. Sin experiencias inventadas.
+- Conversación que se busca provocar: qué cambio de entorno ayudó de verdad a concentrarse y cuánto duró.
+- Imagen: estilo lista, tema oscuro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2027-01-02.png
+- Publicación: pendiente de la rutina de publicación.
+- Tareas de Zapier usadas hoy: 0 por ahora.
+- Intervención manual necesaria: no (siguen pendientes los duplicados del 25/12, 30/12 y 31/12).
