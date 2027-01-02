@@ -527,6 +527,6 @@
 - Enfoque original de PuntoBEC: cambiar el entorno, no la voluntad; un solo cambio esta semana. Sin experiencias inventadas.
 - Conversación que se busca provocar: qué cambio de entorno ayudó de verdad a concentrarse y cuánto duró.
 - Imagen: estilo lista, tema oscuro. https://raw.githubusercontent.com/InstalacionesBEC/puntobec-linkedin/main/datos/graficos/2027-01-02.png
-- Publicación: pendiente de la rutina de publicación.
-- Tareas de Zapier usadas hoy: 0 por ahora.
+- Publicación: VERIFICADA por API de LinkedIn (urn:li:share:7545067690428653568, 11:05 Madrid, imagen enviada). Zapier devolvió "Could not find entity" en las dos llamadas de creación, pero solo existe una publicación (sin duplicado).
+- Tareas de Zapier usadas hoy: 0 según billingTasksUsed (2 creaciones con error, 2 lecturas GET).
 - Intervención manual necesaria: no (siguen pendientes los duplicados del 25/12, 30/12 y 31/12).
